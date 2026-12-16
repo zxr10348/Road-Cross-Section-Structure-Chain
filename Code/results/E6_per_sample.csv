@@ -1,0 +1,661 @@
+﻿method,image_id,pred_chain,gt_chain,tp,fp,fn,chain_similarity,length_error
+Original backend,1-1,sidewalk - motorway - isolation_strip - curb_stone - isolation_strip - bicycle_lane,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - bicycle_lane,5,1,1,0.7692307692307692,0
+Original backend,1-2,green_belt - isolation_strip - green_belt - isolation_strip - green_belt - curb_stone - motorway,isolation_strip - curb_stone - motorway,3,4,0,0.6923076923076923,4
+Original backend,2-1,motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,0,3,0.7692307692307692,3
+Original backend,2-2,sidewalk - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,0,2,0.8461538461538461,2
+Original backend,3-1,motorway - green_belt,curb_stone - motorway - curb_stone,1,1,2,0.8461538461538461,1
+Original backend,3-2,curb_stone - green_belt - curb_stone - green_belt - motorway,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,3,2,2,0.6923076923076923,0
+Original backend,4-1,motorway - curb_stone,guardrail - motorway - curb_stone - isolation_strip,2,0,2,0.8461538461538461,2
+Original backend,4-2,green_belt - motorway - curb_stone - motorway,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,2,2,3,0.7692307692307692,1
+Original backend,5-1,motorway,sidewalk - curb_stone - motorway - curb_stone - sidewalk,1,0,4,0.6923076923076923,4
+Original backend,5-2,curb_stone - sidewalk - curb_stone - sidewalk - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,5,1,0,0.7692307692307692,1
+Original backend,6-1,motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,0,3,0.7692307692307692,3
+Original backend,6-2,sidewalk - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,0,2,0.8461538461538461,2
+Original backend,7-1,motorway - curb_stone - green_belt - sidewalk - curb_stone - green_belt,motorway - curb_stone - sidewalk,3,3,0,0.7692307692307692,3
+Original backend,7-2,green_belt - sidewalk - green_belt - sidewalk - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,3,2,0.6923076923076923,1
+Original backend,8-1,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,0,0,0.8461538461538461,0
+Original backend,8-2,motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,motorway - curb_stone - isolation_strip,3,2,0,0.8461538461538461,2
+Original backend,9-1,sidewalk - motorway,sidewalk - motorway - sidewalk,2,0,1,0.9230769230769231,1
+Original backend,9-2,sidewalk - curb_stone - motorway,sidewalk - motorway - sidewalk,2,1,1,0.8461538461538461,0
+Original backend,10-1,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,1,0,0.8461538461538461,1
+Original backend,10-2,curb_stone - sidewalk - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip - curb_stone - isolation_strip,motorway - curb_stone - isolation_strip,3,6,0,0.5384615384615384,6
+Original backend,11-1,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,0,0,0.8461538461538461,0
+Original backend,11-2,motorway,sidewalk - motorway - curb_stone - isolation_strip,1,0,3,0.7692307692307692,3
+Original backend,12-1,motorway,sidewalk - motorway - sidewalk,1,0,2,0.8461538461538461,2
+Original backend,12-2,sidewalk - motorway - sidewalk - motorway - sidewalk,sidewalk - motorway - sidewalk,3,2,0,0.8461538461538461,2
+Original backend,13-1,curb_stone - sidewalk - motorway - guardrail,sidewalk - curb_stone - motorway - guardrail,4,0,0,0.8461538461538461,0
+Original backend,13-2,motorway - curb_stone,sidewalk - motorway - sidewalk,1,1,2,0.8461538461538461,1
+Original backend,14-1,motorway,sidewalk - curb_stone - motorway,1,0,2,0.8461538461538461,2
+Original backend,14-2,motorway,motorway - curb_stone - sidewalk,1,0,2,0.8461538461538461,2
+Original backend,15-1,green_belt - curb_stone - green_belt - motorway,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,2,2,3,0.6923076923076923,1
+Original backend,15-2,green_belt - motorway - green_belt - motorway,green_belt - sidewalk - curb_stone - motorway - green_belt,3,1,2,0.7692307692307692,1
+Original backend,16-1,motorway,motorway,1,0,0,1.0,0
+Original backend,16-2,motorway - curb_stone,motorway - curb_stone - isolation_strip,2,0,1,0.9230769230769231,1
+Original backend,17-1,curb_stone - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip - bicycle_lane,3,3,2,0.7692307692307692,1
+Original backend,17-2,isolation_strip - motorway,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,2,0,3,0.7692307692307692,3
+Original backend,18-1,curb_stone - isolation_strip - motorway - isolation_strip - green_belt - isolation_strip - curb_stone - green_belt,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,3,0,0.5384615384615384,3
+Original backend,18-2,curb_stone - isolation_strip - curb_stone - isolation_strip - curb_stone - motorway - isolation_strip - curb_stone - isolation_strip - curb_stone,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,5,0,0.6153846153846154,5
+Original backend,19-1,motorway - curb_stone,motorway - curb_stone - isolation_strip,2,0,1,0.9230769230769231,1
+Original backend,19-2,motorway,sidewalk - curb_stone - motorway - curb_stone - sidewalk,1,0,4,0.6923076923076923,4
+Original backend,20-1,sidewalk - motorway,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,0,3,0.7692307692307692,3
+Original backend,20-2,motorway - sidewalk,motorway - curb_stone - sidewalk,2,0,1,0.9230769230769231,1
+Original backend,21-1,curb_stone - motorway - isolation_strip - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,3,2,1,0.8461538461538461,1
+Original backend,21-2,motorway - guardrail,isolation_strip - curb_stone - motorway - guardrail,2,0,2,0.8461538461538461,2
+Original backend,65-1,motorway - curb_stone - bicycle_lane - curb_stone - isolation_strip - bicycle_lane,guardrail - motorway - curb_stone - isolation_strip - bicycle_lane,4,2,1,0.7692307692307692,1
+Original backend,65-2,motorway - curb_stone - motorway,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,2,1,3,0.7692307692307692,2
+Original backend,66-1,motorway,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,1,0,4,0.6923076923076923,4
+Original backend,66-2,motorway,sidewalk - motorway - curb_stone - isolation_strip,1,0,3,0.7692307692307692,3
+Original backend,69-1,motorway,guardrail - motorway,1,0,1,0.9230769230769231,1
+Original backend,69-2,motorway,motorway - guardrail,1,0,1,0.9230769230769231,1
+Original backend,72-1,curb_stone - motorway - sidewalk - curb_stone,guardrail - motorway - curb_stone - isolation_strip,2,2,2,0.7692307692307692,0
+Original backend,72-2,isolation_strip - curb_stone - isolation_strip - motorway,isolation_strip - curb_stone - motorway - guardrail,3,1,1,0.8461538461538461,0
+Original backend,82-1,green_belt - guardrail - green_belt - guardrail - motorway - isolation_strip - curb_stone - isolation_strip - curb_stone,guardrail - motorway - curb_stone - isolation_strip,4,5,0,0.6153846153846154,5
+Original backend,82-2,motorway,motorway - guardrail,1,0,1,0.9230769230769231,1
+Original backend,85-1,curb_stone - motorway - curb_stone - motorway - curb_stone,guardrail - motorway - curb_stone - isolation_strip,2,3,2,0.7692307692307692,1
+Original backend,85-2,motorway - isolation_strip - motorway,isolation_strip - curb_stone - motorway - guardrail,2,1,2,0.7692307692307692,1
+Original backend,86-1,green_belt - motorway - green_belt,motorway - curb_stone - isolation_strip,1,2,2,0.7692307692307692,0
+Original backend,86-2,green_belt - motorway - green_belt,isolation_strip - curb_stone - motorway,1,2,2,0.7692307692307692,0
+Original backend,87-1,sidewalk - motorway - green_belt,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,1,3,0.7692307692307692,2
+Original backend,87-2,green_belt - motorway - curb_stone,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,1,3,0.7692307692307692,2
+Original backend,88-1,curb_stone - motorway,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,0,3,0.7692307692307692,3
+Original backend,88-2,sidewalk - motorway - curb_stone,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,0,2,0.8461538461538461,2
+Original backend,89-1,isolation_strip - motorway - sidewalk - motorway - curb_stone - sidewalk - curb_stone - sidewalk - curb_stone,guardrail - motorway - isolation_strip - motorway - curb_stone - sidewalk,5,4,1,0.6153846153846154,3
+Original backend,89-2,green_belt - sidewalk - guardrail,sidewalk - curb_stone - motorway - isolation_strip - motorway - guardrail,2,1,4,0.6153846153846154,3
+Original backend,90-1,curb_stone - motorway - guardrail - curb_stone - guardrail - curb_stone,guardrail - motorway - curb_stone - guardrail,4,2,0,0.7692307692307692,2
+Original backend,90-2,curb_stone - motorway,guardrail - curb_stone - motorway - guardrail,2,0,2,0.8461538461538461,2
+Original backend,91-1,curb_stone - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,1,0,0.7692307692307692,1
+Original backend,91-2,curb_stone - motorway - isolation_strip - curb_stone - isolation_strip - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,2,0,0.7692307692307692,2
+Original backend,92-1,curb_stone - motorway,guardrail - curb_stone - motorway - curb_stone - isolation_strip,2,0,3,0.7692307692307692,3
+Original backend,92-2,sidewalk - motorway - curb_stone,isolation_strip - curb_stone - motorway - curb_stone - guardrail,2,1,3,0.7692307692307692,2
+Original backend,93-1,curb_stone - motorway,guardrail - motorway - curb_stone - isolation_strip,2,0,2,0.7692307692307692,2
+Original backend,93-2,isolation_strip - curb_stone - isolation_strip - curb_stone - isolation_strip - motorway,isolation_strip - curb_stone - motorway - guardrail,3,3,1,0.6923076923076923,2
+Original backend,94-1,motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,3,2,1,0.7692307692307692,1
+Original backend,94-2,curb_stone - isolation_strip - curb_stone - isolation_strip - motorway,isolation_strip - curb_stone - motorway - guardrail,3,2,1,0.7692307692307692,1
+Original backend,95-1,motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,3,2,1,0.7692307692307692,1
+Original backend,95-2,curb_stone - motorway,isolation_strip - curb_stone - motorway - guardrail,2,0,2,0.8461538461538461,2
+Original backend,96-1,motorway,guardrail - motorway - curb_stone - sidewalk,1,0,3,0.7692307692307692,3
+Original backend,96-2,sidewalk - motorway,sidewalk - curb_stone - motorway - guardrail,2,0,2,0.8461538461538461,2
+Original backend,97-1,motorway - isolation_strip - curb_stone - isolation_strip,motorway - guardrail - motorway - curb_stone - isolation_strip,3,1,2,0.8461538461538461,1
+Original backend,97-2,curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - guardrail - motorway,3,1,2,0.7692307692307692,1
+Original backend,98-1,isolation_strip - motorway - isolation_strip,isolation_strip - motorway - isolation_strip,3,0,0,1.0,0
+Original backend,98-2,isolation_strip - curb_stone - isolation_strip - motorway - isolation_strip,isolation_strip - motorway - isolation_strip,3,2,0,0.8461538461538461,2
+Original backend,99-1,curb_stone - green_belt - curb_stone - sidewalk - motorway - sidewalk - motorway,sidewalk - curb_stone - motorway - sidewalk,4,3,0,0.6923076923076923,3
+Original backend,99-2,motorway - sidewalk - motorway - sidewalk - curb_stone - sidewalk - curb_stone,sidewalk - motorway - curb_stone - sidewalk,4,3,0,0.7692307692307692,3
+Original backend,100-1,motorway - curb_stone - sidewalk - curb_stone - sidewalk,motorway - curb_stone - sidewalk,3,2,0,0.8461538461538461,2
+Original backend,100-2,green_belt - curb_stone - sidewalk - green_belt - sidewalk - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,3,1,0.6153846153846154,2
+Original backend,101-1,sidewalk - curb_stone - sidewalk - motorway - sidewalk - isolation_strip - sidewalk - isolation_strip,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,4,1,0.6923076923076923,3
+Original backend,101-2,isolation_strip - motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,1,2,0.8461538461538461,1
+Original backend,102-1,isolation_strip - motorway - isolation_strip - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - isolation_strip,4,1,0,0.7692307692307692,1
+Original backend,102-2,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - isolation_strip,4,1,0,0.7692307692307692,1
+Original backend,103-1,curb_stone - isolation_strip - curb_stone - motorway,guardrail - curb_stone - motorway - sidewalk,2,2,2,0.7692307692307692,0
+Original backend,103-2,sidewalk - motorway - curb_stone,sidewalk - curb_stone - motorway - guardrail,3,0,1,0.8461538461538461,1
+Original backend,104-1,curb_stone - motorway,guardrail - curb_stone - motorway - sidewalk,2,0,2,0.8461538461538461,2
+Original backend,104-2,motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,sidewalk - motorway - curb_stone - guardrail,2,3,2,0.6923076923076923,1
+Original backend,105-1,curb_stone - motorway,guardrail - curb_stone - motorway - curb_stone - isolation_strip,2,0,3,0.7692307692307692,3
+Original backend,105-2,motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,motorway - curb_stone - guardrail,2,3,1,0.7692307692307692,2
+Original backend,106-1,motorway - curb_stone - isolation_strip - curb_stone - isolation_strip - curb_stone,guardrail - motorway - curb_stone - isolation_strip,3,3,1,0.6923076923076923,2
+Original backend,106-2,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - guardrail,3,2,1,0.7692307692307692,1
+Original backend,107-1,guardrail - motorway,motorway - guardrail - motorway - sidewalk,2,0,2,0.8461538461538461,2
+Original backend,107-2,motorway - guardrail - motorway,motorway - guardrail - motorway,3,0,0,1.0,0
+Original backend,108-1,sidewalk,motorway - guardrail,0,1,2,0.8461538461538461,1
+Original backend,108-2,motorway,sidewalk - guardrail - motorway,1,0,2,0.8461538461538461,2
+Original backend,109-1,motorway,sidewalk - motorway - curb_stone - sidewalk,1,0,3,0.7692307692307692,3
+Original backend,109-2,sidewalk - motorway,sidewalk - curb_stone - motorway - sidewalk,2,0,2,0.8461538461538461,2
+Original backend,110-1,sidewalk - motorway,sidewalk - curb_stone - motorway - sidewalk,2,0,2,0.8461538461538461,2
+Original backend,110-2,curb_stone - sidewalk - motorway - isolation_strip - curb_stone - isolation_strip - curb_stone - isolation_strip,sidewalk - motorway - curb_stone - isolation_strip,4,4,0,0.6923076923076923,4
+Original backend,111-1,motorway,motorway - green_belt,1,0,1,0.9230769230769231,1
+Original backend,111-2,curb_stone - motorway,green_belt - motorway,1,1,1,0.9230769230769231,0
+Original backend,114-1,curb_stone - motorway,sidewalk - motorway - curb_stone - sidewalk,2,0,2,0.7692307692307692,2
+Original backend,114-2,motorway,sidewalk - motorway - sidewalk,1,0,2,0.8461538461538461,2
+Original backend,115-1,isolation_strip - motorway - isolation_strip,isolation_strip - motorway - isolation_strip,3,0,0,1.0,0
+Original backend,115-2,isolation_strip - curb_stone - isolation_strip - motorway - isolation_strip,sidewalk - curb_stone - motorway - isolation_strip,3,2,1,0.8461538461538461,1
+SAM quality,1-1,sidewalk - motorway - guardrail - motorway - curb_stone - isolation_strip - bicycle_lane,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - bicycle_lane,4,3,2,0.7692307692307692,1
+SAM quality,1-2,sidewalk - guardrail - green_belt - isolation_strip - green_belt - isolation_strip - green_belt - curb_stone - motorway,isolation_strip - curb_stone - motorway,3,6,0,0.5384615384615384,6
+SAM quality,2-1,guardrail - curb_stone - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,1,2,0.8461538461538461,1
+SAM quality,2-2,sidewalk - motorway - curb_stone - guardrail - isolation_strip - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,2,1,0.7692307692307692,1
+SAM quality,3-1,motorway - curb_stone - guardrail - green_belt,curb_stone - motorway - curb_stone,2,2,1,0.7692307692307692,1
+SAM quality,3-2,curb_stone - green_belt - curb_stone - motorway - guardrail - bicycle_lane,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,3,3,2,0.6923076923076923,1
+SAM quality,4-1,motorway - curb_stone,guardrail - motorway - curb_stone - isolation_strip,2,0,2,0.8461538461538461,2
+SAM quality,4-2,green_belt - guardrail - curb_stone - motorway - curb_stone,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,3,2,2,0.7692307692307692,0
+SAM quality,5-1,motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,0,2,0.8461538461538461,2
+SAM quality,5-2,curb_stone - motorway - sidewalk - curb_stone - sidewalk - guardrail - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,5,2,0,0.6923076923076923,2
+SAM quality,6-1,motorway - green_belt - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,1,2,0.7692307692307692,1
+SAM quality,6-2,guardrail - curb_stone - sidewalk - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,1,1,0.7692307692307692,0
+SAM quality,7-1,motorway - curb_stone - green_belt - sidewalk - curb_stone - green_belt,motorway - curb_stone - sidewalk,3,3,0,0.7692307692307692,3
+SAM quality,7-2,green_belt - sidewalk - curb_stone - motorway - sidewalk - motorway - sidewalk - green_belt,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,4,1,0.6923076923076923,3
+SAM quality,8-1,isolation_strip - curb_stone - isolation_strip - curb_stone - guardrail - motorway,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,1,0,0.7692307692307692,1
+SAM quality,8-2,motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,motorway - curb_stone - isolation_strip,3,2,0,0.8461538461538461,2
+SAM quality,9-1,sidewalk - curb_stone - motorway - curb_stone,sidewalk - motorway - sidewalk,2,2,1,0.8461538461538461,1
+SAM quality,9-2,sidewalk - curb_stone - motorway - curb_stone - guardrail,sidewalk - motorway - sidewalk,2,3,1,0.7692307692307692,2
+SAM quality,10-1,green_belt - isolation_strip - curb_stone - isolation_strip - curb_stone - motorway - guardrail - motorway - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,4,0,0.6153846153846154,4
+SAM quality,10-2,guardrail - curb_stone - sidewalk - motorway - isolation_strip - curb_stone,motorway - curb_stone - isolation_strip,3,3,0,0.6923076923076923,3
+SAM quality,11-1,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway - guardrail - motorway - sidewalk,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,3,0,0.6153846153846154,3
+SAM quality,11-2,curb_stone - motorway - curb_stone - isolation_strip,sidewalk - motorway - curb_stone - isolation_strip,3,1,1,0.9230769230769231,0
+SAM quality,12-1,curb_stone - motorway - curb_stone - guardrail,sidewalk - motorway - sidewalk,1,3,2,0.7692307692307692,1
+SAM quality,12-2,sidewalk - guardrail - sidewalk - curb_stone - motorway,sidewalk - motorway - sidewalk,3,2,0,0.7692307692307692,2
+SAM quality,13-1,sidewalk - curb_stone - motorway - guardrail,sidewalk - curb_stone - motorway - guardrail,4,0,0,1.0,0
+SAM quality,13-2,sidewalk - curb_stone - motorway - curb_stone - isolation_strip,sidewalk - motorway - sidewalk,2,3,1,0.7692307692307692,2
+SAM quality,14-1,sidewalk - motorway - curb_stone,sidewalk - curb_stone - motorway,3,0,0,0.8461538461538461,0
+SAM quality,14-2,curb_stone - motorway - curb_stone - guardrail,motorway - curb_stone - sidewalk,2,2,1,0.8461538461538461,1
+SAM quality,15-1,green_belt - curb_stone - motorway - curb_stone,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,3,1,2,0.8461538461538461,1
+SAM quality,15-2,green_belt - guardrail - motorway - curb_stone - green_belt,green_belt - sidewalk - curb_stone - motorway - green_belt,4,1,1,0.7692307692307692,0
+SAM quality,16-1,motorway - curb_stone - guardrail,motorway,1,2,0,0.8461538461538461,2
+SAM quality,16-2,motorway - curb_stone,motorway - curb_stone - isolation_strip,2,0,1,0.9230769230769231,1
+SAM quality,17-1,green_belt - isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip - bicycle_lane,3,3,2,0.6923076923076923,1
+SAM quality,17-2,curb_stone - isolation_strip - motorway - curb_stone - guardrail,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,4,1,1,0.7692307692307692,0
+SAM quality,18-1,isolation_strip - curb_stone - motorway - isolation_strip - curb_stone - bicycle_lane - sidewalk - green_belt,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,3,0,0.6923076923076923,3
+SAM quality,18-2,curb_stone - guardrail - isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - curb_stone,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,3,0,0.7692307692307692,3
+SAM quality,19-1,sidewalk - motorway - curb_stone - guardrail,motorway - curb_stone - isolation_strip,2,2,1,0.8461538461538461,1
+SAM quality,19-2,sidewalk - guardrail - curb_stone - motorway,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,1,2,0.7692307692307692,1
+SAM quality,20-1,green_belt - sidewalk - motorway - curb_stone,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,1,2,0.7692307692307692,1
+SAM quality,20-2,guardrail - curb_stone - motorway - sidewalk,motorway - curb_stone - sidewalk,3,1,0,0.8461538461538461,1
+SAM quality,21-1,curb_stone - motorway - bicycle_lane - isolation_strip - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,3,3,1,0.7692307692307692,2
+SAM quality,21-2,motorway - curb_stone - motorway - curb_stone - guardrail,isolation_strip - curb_stone - motorway - guardrail,3,2,1,0.8461538461538461,1
+SAM quality,65-1,curb_stone - motorway - curb_stone - guardrail - isolation_strip - bicycle_lane,guardrail - motorway - curb_stone - isolation_strip - bicycle_lane,5,1,0,0.8461538461538461,1
+SAM quality,65-2,curb_stone - motorway - curb_stone - guardrail,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,3,1,2,0.7692307692307692,1
+SAM quality,66-1,curb_stone - motorway - guardrail - motorway - curb_stone - sidewalk,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,3,3,2,0.6923076923076923,1
+SAM quality,66-2,curb_stone - motorway - guardrail - motorway - sidewalk,sidewalk - motorway - curb_stone - isolation_strip,3,2,1,0.6923076923076923,1
+SAM quality,69-1,curb_stone - motorway - guardrail - motorway - sidewalk,guardrail - motorway,2,3,0,0.7692307692307692,3
+SAM quality,69-2,motorway - curb_stone - guardrail - isolation_strip,motorway - guardrail,2,2,0,0.8461538461538461,2
+SAM quality,72-1,green_belt - isolation_strip - curb_stone - motorway - sidewalk - curb_stone,guardrail - motorway - curb_stone - isolation_strip,3,3,1,0.6153846153846154,2
+SAM quality,72-2,isolation_strip - curb_stone - isolation_strip - curb_stone - guardrail - bicycle_lane - motorway,isolation_strip - curb_stone - motorway - guardrail,4,3,0,0.6923076923076923,3
+SAM quality,82-1,green_belt - guardrail - motorway - isolation_strip - curb_stone - motorway,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.7692307692307692,2
+SAM quality,82-2,isolation_strip - motorway - curb_stone - guardrail,motorway - guardrail,2,2,0,0.8461538461538461,2
+SAM quality,85-1,sidewalk - isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,3,3,1,0.7692307692307692,2
+SAM quality,85-2,curb_stone - motorway - isolation_strip - motorway - sidewalk,isolation_strip - curb_stone - motorway - guardrail,3,2,1,0.6923076923076923,1
+SAM quality,86-1,sidewalk - curb_stone - green_belt - motorway - curb_stone - green_belt,motorway - curb_stone - isolation_strip,2,4,1,0.6923076923076923,3
+SAM quality,86-2,green_belt - curb_stone - motorway - green_belt,isolation_strip - curb_stone - motorway,2,2,1,0.8461538461538461,1
+SAM quality,87-1,sidewalk - motorway - curb_stone - green_belt,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,1,2,0.8461538461538461,1
+SAM quality,87-2,green_belt - sidewalk - guardrail - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,3,2,0.7692307692307692,1
+SAM quality,88-1,guardrail - isolation_strip - curb_stone - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,2,2,0.7692307692307692,0
+SAM quality,88-2,guardrail - curb_stone - sidewalk - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,2,1,0.7692307692307692,1
+SAM quality,89-1,curb_stone - isolation_strip - motorway - curb_stone - sidewalk,guardrail - motorway - isolation_strip - motorway - curb_stone - sidewalk,4,1,2,0.8461538461538461,1
+SAM quality,89-2,green_belt - sidewalk - motorway - curb_stone - guardrail,sidewalk - curb_stone - motorway - isolation_strip - motorway - guardrail,4,1,2,0.6923076923076923,1
+SAM quality,90-1,green_belt - isolation_strip - curb_stone - motorway - guardrail - curb_stone - isolation_strip - sidewalk,guardrail - motorway - curb_stone - guardrail,3,5,1,0.5384615384615384,4
+SAM quality,90-2,curb_stone - motorway,guardrail - curb_stone - motorway - guardrail,2,0,2,0.8461538461538461,2
+SAM quality,91-1,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,2,0,0.8461538461538461,2
+SAM quality,91-2,green_belt - isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,3,0,0.7692307692307692,3
+SAM quality,92-1,isolation_strip - curb_stone - motorway - curb_stone - bicycle_lane,guardrail - curb_stone - motorway - curb_stone - isolation_strip,4,1,1,0.8461538461538461,0
+SAM quality,92-2,sidewalk - curb_stone - motorway - curb_stone - isolation_strip - green_belt,isolation_strip - curb_stone - motorway - curb_stone - guardrail,4,2,1,0.7692307692307692,1
+SAM quality,93-1,green_belt - isolation_strip - curb_stone - motorway - curb_stone - guardrail,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.6923076923076923,2
+SAM quality,93-2,isolation_strip - curb_stone - motorway - curb_stone - guardrail - bicycle_lane,isolation_strip - curb_stone - motorway - guardrail,4,2,0,0.8461538461538461,2
+SAM quality,94-1,guardrail - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.8461538461538461,2
+SAM quality,94-2,curb_stone - isolation_strip - curb_stone - guardrail - bicycle_lane - isolation_strip - motorway,isolation_strip - curb_stone - motorway - guardrail,4,3,0,0.6153846153846154,3
+SAM quality,95-1,guardrail - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.8461538461538461,2
+SAM quality,95-2,green_belt - isolation_strip - curb_stone - motorway - curb_stone,isolation_strip - curb_stone - motorway - guardrail,3,2,1,0.8461538461538461,1
+SAM quality,96-1,motorway - curb_stone - guardrail - bicycle_lane,guardrail - motorway - curb_stone - sidewalk,3,1,1,0.7692307692307692,0
+SAM quality,96-2,sidewalk - guardrail - curb_stone - motorway - bicycle_lane,sidewalk - curb_stone - motorway - guardrail,4,1,0,0.8461538461538461,1
+SAM quality,97-1,motorway - guardrail - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,motorway - guardrail - motorway - curb_stone - isolation_strip,5,2,0,0.8461538461538461,2
+SAM quality,97-2,isolation_strip - curb_stone - motorway - curb_stone - guardrail - bicycle_lane,isolation_strip - curb_stone - motorway - guardrail - motorway,4,2,1,0.8461538461538461,1
+SAM quality,98-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail - isolation_strip,isolation_strip - motorway - isolation_strip,3,3,0,0.7692307692307692,3
+SAM quality,98-2,guardrail - isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,isolation_strip - motorway - isolation_strip,3,3,0,0.7692307692307692,3
+SAM quality,99-1,curb_stone - green_belt - isolation_strip - curb_stone - sidewalk - motorway,sidewalk - curb_stone - motorway - sidewalk,3,3,1,0.6153846153846154,2
+SAM quality,99-2,motorway - guardrail - motorway - sidewalk - curb_stone - sidewalk - curb_stone - isolation_strip - green_belt,sidewalk - motorway - curb_stone - sidewalk,4,5,0,0.5384615384615384,5
+SAM quality,100-1,motorway - curb_stone - sidewalk,motorway - curb_stone - sidewalk,3,0,0,1.0,0
+SAM quality,100-2,green_belt - curb_stone - sidewalk - motorway - guardrail - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,2,1,0.7692307692307692,1
+SAM quality,101-1,sidewalk - curb_stone - motorway - curb_stone - sidewalk - isolation_strip,sidewalk - curb_stone - motorway - curb_stone - sidewalk,5,1,0,0.9230769230769231,1
+SAM quality,101-2,isolation_strip - curb_stone - motorway - guardrail - motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,3,1,0.7692307692307692,2
+SAM quality,102-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail - isolation_strip,isolation_strip - curb_stone - motorway - isolation_strip,4,2,0,0.8461538461538461,2
+SAM quality,102-2,guardrail - isolation_strip - curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - isolation_strip,4,2,0,0.6923076923076923,2
+SAM quality,103-1,curb_stone - green_belt - isolation_strip - curb_stone - motorway,guardrail - curb_stone - motorway - sidewalk,2,3,2,0.6923076923076923,1
+SAM quality,103-2,sidewalk - curb_stone - motorway - curb_stone - isolation_strip - green_belt,sidewalk - curb_stone - motorway - guardrail,3,3,1,0.7692307692307692,2
+SAM quality,104-1,sidewalk - guardrail - curb_stone - motorway,guardrail - curb_stone - motorway - sidewalk,4,0,0,0.8461538461538461,0
+SAM quality,104-2,sidewalk - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,sidewalk - motorway - curb_stone - guardrail,3,3,1,0.7692307692307692,2
+SAM quality,105-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail,guardrail - curb_stone - motorway - curb_stone - isolation_strip,5,0,0,0.8461538461538461,0
+SAM quality,105-2,guardrail - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,motorway - curb_stone - guardrail,3,3,0,0.6923076923076923,3
+SAM quality,106-1,guardrail - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip - curb_stone,guardrail - motorway - curb_stone - isolation_strip,4,3,0,0.7692307692307692,3
+SAM quality,106-2,isolation_strip - curb_stone - motorway - curb_stone - guardrail - bicycle_lane,isolation_strip - curb_stone - motorway - guardrail,4,2,0,0.8461538461538461,2
+SAM quality,107-1,motorway - guardrail - motorway - curb_stone - sidewalk,motorway - guardrail - motorway - sidewalk,4,1,0,0.9230769230769231,1
+SAM quality,107-2,green_belt - sidewalk - motorway - guardrail - motorway,motorway - guardrail - motorway,3,2,0,0.8461538461538461,2
+SAM quality,108-1,motorway - curb_stone - guardrail - sidewalk,motorway - guardrail,2,2,0,0.8461538461538461,2
+SAM quality,108-2,sidewalk - guardrail - curb_stone - motorway,sidewalk - guardrail - motorway,3,1,0,0.9230769230769231,1
+SAM quality,109-1,sidewalk - motorway - curb_stone,sidewalk - motorway - curb_stone - sidewalk,3,0,1,0.9230769230769231,1
+SAM quality,109-2,sidewalk - bicycle_lane - curb_stone - motorway - curb_stone,sidewalk - curb_stone - motorway - sidewalk,3,2,1,0.8461538461538461,1
+SAM quality,110-1,sidewalk - curb_stone - motorway,sidewalk - curb_stone - motorway - sidewalk,3,0,1,0.9230769230769231,1
+SAM quality,110-2,sidewalk - curb_stone - motorway - guardrail - sidewalk - motorway - isolation_strip - curb_stone - bicycle_lane,sidewalk - motorway - curb_stone - isolation_strip,4,5,0,0.5384615384615384,5
+SAM quality,111-1,curb_stone - motorway - curb_stone - guardrail,motorway - green_belt,1,3,1,0.7692307692307692,2
+SAM quality,111-2,curb_stone - motorway - curb_stone - guardrail,green_belt - motorway,1,3,1,0.7692307692307692,2
+SAM quality,114-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail,sidewalk - motorway - curb_stone - sidewalk,2,3,2,0.7692307692307692,1
+SAM quality,114-2,curb_stone - motorway - curb_stone - guardrail,sidewalk - motorway - sidewalk,1,3,2,0.7692307692307692,1
+SAM quality,115-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail - isolation_strip,isolation_strip - motorway - isolation_strip,3,3,0,0.7692307692307692,3
+SAM quality,115-2,guardrail - isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - isolation_strip,3,3,1,0.7692307692307692,2
+MLP without KG,1-1,sidewalk - motorway - guardrail - motorway - sidewalk - curb_stone - isolation_strip - bicycle_lane,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - bicycle_lane,4,4,2,0.6923076923076923,2
+MLP without KG,1-2,sidewalk - guardrail - isolation_strip - green_belt - isolation_strip - green_belt - curb_stone - motorway,isolation_strip - curb_stone - motorway,3,5,0,0.6153846153846154,5
+MLP without KG,2-1,guardrail - curb_stone - green_belt - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,2,2,0.7692307692307692,0
+MLP without KG,2-2,sidewalk - motorway - curb_stone - motorway - guardrail - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,2,1,0.8461538461538461,1
+MLP without KG,3-1,motorway - curb_stone - guardrail - sidewalk - green_belt,curb_stone - motorway - curb_stone,2,3,1,0.6923076923076923,2
+MLP without KG,3-2,green_belt - curb_stone - motorway - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,4,1,1,0.9230769230769231,0
+MLP without KG,4-1,motorway - curb_stone - motorway - curb_stone,guardrail - motorway - curb_stone - isolation_strip,2,2,2,0.7692307692307692,0
+MLP without KG,4-2,green_belt - guardrail - motorway - curb_stone - motorway - curb_stone,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,3,3,2,0.6923076923076923,1
+MLP without KG,5-1,motorway - curb_stone - guardrail - bicycle_lane,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,2,3,0.6923076923076923,1
+MLP without KG,5-2,sidewalk - curb_stone - motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,5,0,0,1.0,0
+MLP without KG,6-1,motorway - sidewalk - motorway - curb_stone - bicycle_lane,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,2,2,0.7692307692307692,0
+MLP without KG,6-2,sidewalk - motorway - guardrail - motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,2,1,0.8461538461538461,1
+MLP without KG,7-1,motorway - sidewalk - guardrail - curb_stone - motorway - green_belt,motorway - curb_stone - sidewalk,3,3,0,0.6923076923076923,3
+MLP without KG,7-2,green_belt - curb_stone - motorway - sidewalk - motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,5,2,0,0.7692307692307692,2
+MLP without KG,8-1,isolation_strip - curb_stone - isolation_strip - curb_stone - guardrail - bicycle_lane - motorway,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,2,0,0.6923076923076923,2
+MLP without KG,8-2,curb_stone - motorway - isolation_strip - curb_stone - isolation_strip - green_belt,motorway - curb_stone - isolation_strip,3,3,0,0.7692307692307692,3
+MLP without KG,9-1,curb_stone - sidewalk - motorway - curb_stone - guardrail,sidewalk - motorway - sidewalk,2,3,1,0.7692307692307692,2
+MLP without KG,9-2,curb_stone - sidewalk - motorway - guardrail - motorway - curb_stone,sidewalk - motorway - sidewalk,2,4,1,0.6923076923076923,3
+MLP without KG,10-1,isolation_strip - curb_stone - isolation_strip - curb_stone - guardrail - motorway - isolation_strip - bicycle_lane,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,3,0,0.6923076923076923,3
+MLP without KG,10-2,sidewalk - curb_stone - motorway - isolation_strip - curb_stone - guardrail,motorway - curb_stone - isolation_strip,3,3,0,0.6923076923076923,3
+MLP without KG,11-1,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway - guardrail - motorway - sidewalk,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,3,0,0.6153846153846154,3
+MLP without KG,11-2,motorway - guardrail - curb_stone - motorway - curb_stone,sidewalk - motorway - curb_stone - isolation_strip,2,3,2,0.6923076923076923,1
+MLP without KG,12-1,curb_stone - motorway - curb_stone - guardrail,sidewalk - motorway - sidewalk,1,3,2,0.7692307692307692,1
+MLP without KG,12-2,sidewalk - curb_stone - motorway - guardrail - motorway - curb_stone - sidewalk,sidewalk - motorway - sidewalk,3,4,0,0.6923076923076923,4
+MLP without KG,13-1,sidewalk - curb_stone - motorway - guardrail - curb_stone,sidewalk - curb_stone - motorway - guardrail,4,1,0,0.9230769230769231,1
+MLP without KG,13-2,motorway - curb_stone - motorway - curb_stone - guardrail - isolation_strip - sidewalk,sidewalk - motorway - sidewalk,2,5,1,0.6153846153846154,4
+MLP without KG,14-1,motorway - curb_stone - guardrail,sidewalk - curb_stone - motorway,2,1,1,0.8461538461538461,0
+MLP without KG,14-2,guardrail - motorway - curb_stone,motorway - curb_stone - sidewalk,2,1,1,0.8461538461538461,0
+MLP without KG,15-1,sidewalk - green_belt - curb_stone - motorway,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,2,2,3,0.6923076923076923,1
+MLP without KG,15-2,green_belt - curb_stone - motorway - curb_stone - green_belt,green_belt - sidewalk - curb_stone - motorway - green_belt,4,1,1,0.8461538461538461,0
+MLP without KG,16-1,sidewalk - motorway - curb_stone - guardrail,motorway,1,3,0,0.7692307692307692,3
+MLP without KG,16-2,motorway - curb_stone,motorway - curb_stone - isolation_strip,2,0,1,0.9230769230769231,1
+MLP without KG,17-1,green_belt - isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip - bicycle_lane,3,3,2,0.6923076923076923,1
+MLP without KG,17-2,curb_stone - isolation_strip - motorway - curb_stone - guardrail,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,4,1,1,0.7692307692307692,0
+MLP without KG,18-1,isolation_strip - curb_stone - motorway - isolation_strip - curb_stone - guardrail - sidewalk - green_belt,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,3,0,0.6923076923076923,3
+MLP without KG,18-2,curb_stone - isolation_strip - motorway - isolation_strip - curb_stone - guardrail,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,1,0,0.6923076923076923,1
+MLP without KG,19-1,sidewalk - motorway - curb_stone - guardrail,motorway - curb_stone - isolation_strip,2,2,1,0.8461538461538461,1
+MLP without KG,19-2,bicycle_lane - motorway - curb_stone,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,1,3,0.7692307692307692,2
+MLP without KG,20-1,green_belt - sidewalk - motorway - curb_stone - guardrail,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,2,2,0.7692307692307692,0
+MLP without KG,20-2,guardrail - curb_stone - motorway - sidewalk,motorway - curb_stone - sidewalk,3,1,0,0.8461538461538461,1
+MLP without KG,21-1,guardrail - curb_stone - motorway - curb_stone - motorway - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,3,0,0.7692307692307692,3
+MLP without KG,21-2,curb_stone - motorway - curb_stone - guardrail,isolation_strip - curb_stone - motorway - guardrail,3,1,1,0.8461538461538461,0
+MLP without KG,65-1,curb_stone - motorway - isolation_strip - curb_stone - guardrail - bicycle_lane,guardrail - motorway - curb_stone - isolation_strip - bicycle_lane,5,1,0,0.7692307692307692,1
+MLP without KG,65-2,curb_stone - motorway - guardrail - motorway - curb_stone,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,3,2,2,0.6923076923076923,0
+MLP without KG,66-1,motorway - curb_stone - motorway - sidewalk,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,2,2,3,0.7692307692307692,1
+MLP without KG,66-2,green_belt - isolation_strip - motorway,sidewalk - motorway - curb_stone - isolation_strip,2,1,2,0.6923076923076923,1
+MLP without KG,69-1,sidewalk - curb_stone - motorway,guardrail - motorway,1,2,1,0.8461538461538461,1
+MLP without KG,69-2,motorway - curb_stone,motorway - guardrail,1,1,1,0.9230769230769231,0
+MLP without KG,72-1,green_belt - isolation_strip - curb_stone - motorway - guardrail - motorway - sidewalk - curb_stone - bicycle_lane,guardrail - motorway - curb_stone - isolation_strip,4,5,0,0.5384615384615384,5
+MLP without KG,72-2,isolation_strip - curb_stone - isolation_strip - curb_stone - guardrail - bicycle_lane - motorway,isolation_strip - curb_stone - motorway - guardrail,4,3,0,0.6923076923076923,3
+MLP without KG,82-1,green_belt - guardrail - motorway - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,1,0,0.9230769230769231,1
+MLP without KG,82-2,isolation_strip - motorway - curb_stone - guardrail,motorway - guardrail,2,2,0,0.8461538461538461,2
+MLP without KG,85-1,sidewalk - isolation_strip - curb_stone - motorway - curb_stone - guardrail,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.6923076923076923,2
+MLP without KG,85-2,curb_stone - motorway - curb_stone - isolation_strip - motorway - sidewalk,isolation_strip - curb_stone - motorway - guardrail,3,3,1,0.6923076923076923,2
+MLP without KG,86-1,sidewalk - curb_stone - green_belt - motorway - green_belt,motorway - curb_stone - isolation_strip,2,3,1,0.6923076923076923,2
+MLP without KG,86-2,green_belt - curb_stone - motorway - curb_stone - sidewalk,isolation_strip - curb_stone - motorway,2,3,1,0.7692307692307692,2
+MLP without KG,87-1,sidewalk - curb_stone - motorway - curb_stone - green_belt,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,1,1,0.9230769230769231,0
+MLP without KG,87-2,green_belt - sidewalk - guardrail - motorway - curb_stone,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,2,2,0.7692307692307692,0
+MLP without KG,88-1,isolation_strip - curb_stone - motorway - curb_stone,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,1,2,0.8461538461538461,1
+MLP without KG,88-2,sidewalk - motorway - guardrail - sidewalk - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,3,1,0.6923076923076923,2
+MLP without KG,89-1,curb_stone - isolation_strip - motorway - curb_stone - sidewalk,guardrail - motorway - isolation_strip - motorway - curb_stone - sidewalk,4,1,2,0.8461538461538461,1
+MLP without KG,89-2,green_belt - sidewalk - motorway - curb_stone - isolation_strip - guardrail,sidewalk - curb_stone - motorway - isolation_strip - motorway - guardrail,5,1,1,0.6923076923076923,0
+MLP without KG,90-1,guardrail - curb_stone - motorway - isolation_strip - motorway - curb_stone - motorway - curb_stone - guardrail,guardrail - motorway - curb_stone - guardrail,4,5,0,0.6153846153846154,5
+MLP without KG,90-2,curb_stone - motorway,guardrail - curb_stone - motorway - guardrail,2,0,2,0.8461538461538461,2
+MLP without KG,91-1,sidewalk - isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - curb_stone - guardrail,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,3,0,0.7692307692307692,3
+MLP without KG,91-2,guardrail - curb_stone - motorway - isolation_strip - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,1,0,0.8461538461538461,1
+MLP without KG,92-1,isolation_strip - curb_stone - motorway - curb_stone - bicycle_lane,guardrail - curb_stone - motorway - curb_stone - isolation_strip,4,1,1,0.8461538461538461,0
+MLP without KG,92-2,sidewalk - motorway - curb_stone - isolation_strip - curb_stone,isolation_strip - curb_stone - motorway - curb_stone - guardrail,4,1,1,0.6923076923076923,0
+MLP without KG,93-1,sidewalk - isolation_strip - curb_stone - motorway - curb_stone - motorway,guardrail - motorway - curb_stone - isolation_strip,3,3,1,0.6923076923076923,2
+MLP without KG,93-2,isolation_strip - curb_stone - isolation_strip - curb_stone - guardrail - bicycle_lane - motorway,isolation_strip - curb_stone - motorway - guardrail,4,3,0,0.6923076923076923,3
+MLP without KG,94-1,curb_stone - motorway - curb_stone - isolation_strip - guardrail - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.7692307692307692,2
+MLP without KG,94-2,isolation_strip - curb_stone - isolation_strip - curb_stone - guardrail - bicycle_lane - motorway,isolation_strip - curb_stone - motorway - guardrail,4,3,0,0.6923076923076923,3
+MLP without KG,95-1,curb_stone - motorway - curb_stone - isolation_strip - guardrail - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.7692307692307692,2
+MLP without KG,95-2,green_belt - isolation_strip - curb_stone - motorway - bicycle_lane,isolation_strip - curb_stone - motorway - guardrail,3,2,1,0.8461538461538461,1
+MLP without KG,96-1,motorway - curb_stone - guardrail - bicycle_lane,guardrail - motorway - curb_stone - sidewalk,3,1,1,0.7692307692307692,0
+MLP without KG,96-2,sidewalk - motorway - curb_stone - bicycle_lane,sidewalk - curb_stone - motorway - guardrail,3,1,1,0.7692307692307692,0
+MLP without KG,97-1,sidewalk - motorway - curb_stone - guardrail - isolation_strip - curb_stone - motorway - isolation_strip,motorway - guardrail - motorway - curb_stone - isolation_strip,5,3,0,0.6923076923076923,3
+MLP without KG,97-2,curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - guardrail - motorway,3,1,2,0.7692307692307692,1
+MLP without KG,98-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail - isolation_strip - bicycle_lane,isolation_strip - motorway - isolation_strip,3,4,0,0.6923076923076923,4
+MLP without KG,98-2,motorway - isolation_strip - curb_stone - motorway - guardrail - motorway - curb_stone,isolation_strip - motorway - isolation_strip,2,5,1,0.6153846153846154,4
+MLP without KG,99-1,isolation_strip - bicycle_lane - guardrail - green_belt - curb_stone - sidewalk - green_belt - motorway,sidewalk - curb_stone - motorway - sidewalk,3,5,1,0.46153846153846156,4
+MLP without KG,99-2,guardrail - motorway - curb_stone - sidewalk,sidewalk - motorway - curb_stone - sidewalk,3,1,1,0.9230769230769231,0
+MLP without KG,100-1,motorway - curb_stone - sidewalk - curb_stone - guardrail - bicycle_lane,motorway - curb_stone - sidewalk,3,3,0,0.7692307692307692,3
+MLP without KG,100-2,green_belt - sidewalk - curb_stone - motorway - sidewalk - guardrail - bicycle_lane,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,3,1,0.6923076923076923,2
+MLP without KG,101-1,sidewalk - curb_stone - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,1,1,0.9230769230769231,0
+MLP without KG,101-2,isolation_strip - curb_stone - motorway - guardrail - motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,3,1,0.7692307692307692,2
+MLP without KG,102-1,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - bicycle_lane,isolation_strip - curb_stone - motorway - isolation_strip,4,2,0,0.8461538461538461,2
+MLP without KG,102-2,curb_stone - motorway - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - isolation_strip,3,2,1,0.7692307692307692,1
+MLP without KG,103-1,isolation_strip - curb_stone - motorway - guardrail - sidewalk,guardrail - curb_stone - motorway - sidewalk,4,1,0,0.8461538461538461,1
+MLP without KG,103-2,motorway - sidewalk - curb_stone - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - guardrail,3,3,1,0.7692307692307692,2
+MLP without KG,104-1,curb_stone - motorway,guardrail - curb_stone - motorway - sidewalk,2,0,2,0.8461538461538461,2
+MLP without KG,104-2,sidewalk - motorway - guardrail - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,sidewalk - motorway - curb_stone - guardrail,4,4,0,0.6153846153846154,4
+MLP without KG,105-1,sidewalk - isolation_strip - curb_stone - motorway - curb_stone,guardrail - curb_stone - motorway - curb_stone - isolation_strip,4,1,1,0.7692307692307692,0
+MLP without KG,105-2,motorway - curb_stone - isolation_strip,motorway - curb_stone - guardrail,2,1,1,0.9230769230769231,0
+MLP without KG,106-1,guardrail - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.8461538461538461,2
+MLP without KG,106-2,isolation_strip - guardrail - isolation_strip - curb_stone - motorway - curb_stone - guardrail,isolation_strip - curb_stone - motorway - guardrail,4,3,0,0.7692307692307692,3
+MLP without KG,107-1,sidewalk - motorway - guardrail - motorway - curb_stone,motorway - guardrail - motorway - sidewalk,4,1,0,0.8461538461538461,1
+MLP without KG,107-2,sidewalk - motorway - curb_stone - guardrail,motorway - guardrail - motorway,2,2,1,0.7692307692307692,1
+MLP without KG,108-1,guardrail - motorway - curb_stone - sidewalk,motorway - guardrail,2,2,0,0.7692307692307692,2
+MLP without KG,108-2,sidewalk - curb_stone - motorway,sidewalk - guardrail - motorway,2,1,1,0.9230769230769231,0
+MLP without KG,109-1,guardrail - curb_stone - motorway,sidewalk - motorway - curb_stone - sidewalk,2,1,2,0.7692307692307692,1
+MLP without KG,109-2,sidewalk - curb_stone - motorway - curb_stone - bicycle_lane,sidewalk - curb_stone - motorway - sidewalk,3,2,1,0.8461538461538461,1
+MLP without KG,110-1,sidewalk - curb_stone - motorway,sidewalk - curb_stone - motorway - sidewalk,3,0,1,0.9230769230769231,1
+MLP without KG,110-2,sidewalk - curb_stone - motorway - sidewalk - motorway - curb_stone - isolation_strip - sidewalk,sidewalk - motorway - curb_stone - isolation_strip,4,4,0,0.6923076923076923,4
+MLP without KG,111-1,curb_stone - motorway - curb_stone - isolation_strip,motorway - green_belt,1,3,1,0.7692307692307692,2
+MLP without KG,111-2,curb_stone - motorway - curb_stone - guardrail,green_belt - motorway,1,3,1,0.7692307692307692,2
+MLP without KG,114-1,green_belt - sidewalk - curb_stone - motorway - curb_stone,sidewalk - motorway - curb_stone - sidewalk,3,2,1,0.7692307692307692,1
+MLP without KG,114-2,motorway - guardrail - motorway - curb_stone - isolation_strip,sidewalk - motorway - sidewalk,1,4,2,0.6923076923076923,2
+MLP without KG,115-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail - isolation_strip - bicycle_lane,isolation_strip - motorway - isolation_strip,3,4,0,0.6923076923076923,4
+MLP without KG,115-2,motorway - isolation_strip - curb_stone - motorway - guardrail - motorway - curb_stone,sidewalk - curb_stone - motorway - isolation_strip,3,4,1,0.6153846153846154,3
+MLP-KG + Rule,1-1,sidewalk - motorway - sidewalk - motorway - curb_stone - isolation_strip - bicycle_lane,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - bicycle_lane,4,3,2,0.7692307692307692,1
+MLP-KG + Rule,1-2,green_belt - isolation_strip - green_belt - isolation_strip - green_belt - motorway - curb_stone - motorway,isolation_strip - curb_stone - motorway,3,5,0,0.6153846153846154,5
+MLP-KG + Rule,2-1,motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,0,3,0.7692307692307692,3
+MLP-KG + Rule,2-2,sidewalk - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,0,2,0.8461538461538461,2
+MLP-KG + Rule,3-1,motorway - green_belt,curb_stone - motorway - curb_stone,1,1,2,0.8461538461538461,1
+MLP-KG + Rule,3-2,green_belt - curb_stone - green_belt - curb_stone - motorway,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,3,2,2,0.7692307692307692,0
+MLP-KG + Rule,4-1,motorway - curb_stone - motorway - curb_stone,guardrail - motorway - curb_stone - isolation_strip,2,2,2,0.7692307692307692,0
+MLP-KG + Rule,4-2,green_belt - motorway - curb_stone,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,2,1,3,0.6923076923076923,2
+MLP-KG + Rule,5-1,motorway,sidewalk - curb_stone - motorway - curb_stone - sidewalk,1,0,4,0.6923076923076923,4
+MLP-KG + Rule,5-2,sidewalk - curb_stone - sidewalk - curb_stone - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,5,1,0,0.8461538461538461,1
+MLP-KG + Rule,6-1,motorway - sidewalk - motorway - sidewalk - motorway,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,2,2,0.6923076923076923,0
+MLP-KG + Rule,6-2,sidewalk - motorway - sidewalk - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,2,2,0.7692307692307692,0
+MLP-KG + Rule,7-1,motorway - curb_stone - sidewalk - motorway - sidewalk - green_belt,motorway - curb_stone - sidewalk,3,3,0,0.7692307692307692,3
+MLP-KG + Rule,7-2,green_belt - sidewalk - motorway - sidewalk - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,3,2,0.6923076923076923,1
+MLP-KG + Rule,8-1,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,0,0,0.8461538461538461,0
+MLP-KG + Rule,8-2,motorway - curb_stone - isolation_strip,motorway - curb_stone - isolation_strip,3,0,0,1.0,0
+MLP-KG + Rule,9-1,sidewalk - motorway,sidewalk - motorway - sidewalk,2,0,1,0.9230769230769231,1
+MLP-KG + Rule,9-2,sidewalk - curb_stone - sidewalk - curb_stone - motorway,sidewalk - motorway - sidewalk,3,2,0,0.7692307692307692,2
+MLP-KG + Rule,10-1,isolation_strip - curb_stone - isolation_strip - motorway - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,4,1,1,0.8461538461538461,0
+MLP-KG + Rule,10-2,curb_stone - sidewalk - motorway - sidewalk - curb_stone - motorway - curb_stone - isolation_strip - curb_stone,motorway - curb_stone - isolation_strip,3,6,0,0.5384615384615384,6
+MLP-KG + Rule,11-1,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,0,0,0.8461538461538461,0
+MLP-KG + Rule,11-2,motorway,sidewalk - motorway - curb_stone - isolation_strip,1,0,3,0.7692307692307692,3
+MLP-KG + Rule,12-1,motorway,sidewalk - motorway - sidewalk,1,0,2,0.8461538461538461,2
+MLP-KG + Rule,12-2,sidewalk - motorway - sidewalk - motorway - sidewalk,sidewalk - motorway - sidewalk,3,2,0,0.8461538461538461,2
+MLP-KG + Rule,13-1,sidewalk - curb_stone - sidewalk - motorway - guardrail - motorway - guardrail,sidewalk - curb_stone - motorway - guardrail,4,3,0,0.7692307692307692,3
+MLP-KG + Rule,13-2,motorway - curb_stone,sidewalk - motorway - sidewalk,1,1,2,0.8461538461538461,1
+MLP-KG + Rule,14-1,motorway,sidewalk - curb_stone - motorway,1,0,2,0.8461538461538461,2
+MLP-KG + Rule,14-2,motorway,motorway - curb_stone - sidewalk,1,0,2,0.8461538461538461,2
+MLP-KG + Rule,15-1,green_belt - motorway - curb_stone - motorway,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,2,2,3,0.7692307692307692,1
+MLP-KG + Rule,15-2,green_belt - motorway - green_belt - motorway - green_belt - motorway - green_belt,green_belt - sidewalk - curb_stone - motorway - green_belt,3,4,2,0.6923076923076923,2
+MLP-KG + Rule,16-1,motorway,motorway,1,0,0,1.0,0
+MLP-KG + Rule,16-2,motorway - curb_stone - motorway - curb_stone,motorway - curb_stone - isolation_strip,2,2,1,0.8461538461538461,1
+MLP-KG + Rule,17-1,curb_stone - motorway - curb_stone - motorway - isolation_strip - motorway - isolation_strip,guardrail - motorway - curb_stone - isolation_strip - bicycle_lane,3,4,2,0.6923076923076923,2
+MLP-KG + Rule,17-2,isolation_strip - motorway - isolation_strip - motorway,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,2,2,3,0.6923076923076923,1
+MLP-KG + Rule,18-1,isolation_strip - curb_stone - isolation_strip - motorway - isolation_strip - green_belt - isolation_strip - curb_stone - green_belt,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,4,0,0.6153846153846154,4
+MLP-KG + Rule,18-2,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway - isolation_strip - curb_stone,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,2,0,0.7692307692307692,2
+MLP-KG + Rule,19-1,motorway - curb_stone,motorway - curb_stone - isolation_strip,2,0,1,0.9230769230769231,1
+MLP-KG + Rule,19-2,motorway,sidewalk - curb_stone - motorway - curb_stone - sidewalk,1,0,4,0.6923076923076923,4
+MLP-KG + Rule,20-1,sidewalk - motorway,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,0,3,0.7692307692307692,3
+MLP-KG + Rule,20-2,motorway - sidewalk,motorway - curb_stone - sidewalk,2,0,1,0.9230769230769231,1
+MLP-KG + Rule,21-1,curb_stone - motorway - curb_stone - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,3,5,1,0.6153846153846154,4
+MLP-KG + Rule,21-2,motorway - guardrail,isolation_strip - curb_stone - motorway - guardrail,2,0,2,0.8461538461538461,2
+MLP-KG + Rule,65-1,motorway - curb_stone - isolation_strip - curb_stone - isolation_strip - bicycle_lane,guardrail - motorway - curb_stone - isolation_strip - bicycle_lane,4,2,1,0.7692307692307692,1
+MLP-KG + Rule,65-2,motorway - curb_stone - motorway,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,2,1,3,0.7692307692307692,2
+MLP-KG + Rule,66-1,motorway,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,1,0,4,0.6923076923076923,4
+MLP-KG + Rule,66-2,motorway,sidewalk - motorway - curb_stone - isolation_strip,1,0,3,0.7692307692307692,3
+MLP-KG + Rule,69-1,motorway,guardrail - motorway,1,0,1,0.9230769230769231,1
+MLP-KG + Rule,69-2,motorway,motorway - guardrail,1,0,1,0.9230769230769231,1
+MLP-KG + Rule,72-1,curb_stone - motorway - sidewalk - motorway - curb_stone - sidewalk,guardrail - motorway - curb_stone - isolation_strip,2,4,2,0.6923076923076923,2
+MLP-KG + Rule,72-2,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - guardrail,3,2,1,0.7692307692307692,1
+MLP-KG + Rule,82-1,green_belt - guardrail - green_belt - guardrail - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,7,0,0.46153846153846156,7
+MLP-KG + Rule,82-2,motorway,motorway - guardrail,1,0,1,0.9230769230769231,1
+MLP-KG + Rule,85-1,curb_stone - motorway - curb_stone - motorway - curb_stone,guardrail - motorway - curb_stone - isolation_strip,2,3,2,0.7692307692307692,1
+MLP-KG + Rule,85-2,motorway - isolation_strip - motorway,isolation_strip - curb_stone - motorway - guardrail,2,1,2,0.7692307692307692,1
+MLP-KG + Rule,86-1,green_belt - motorway - green_belt,motorway - curb_stone - isolation_strip,1,2,2,0.7692307692307692,0
+MLP-KG + Rule,86-2,green_belt - motorway - green_belt,isolation_strip - curb_stone - motorway,1,2,2,0.7692307692307692,0
+MLP-KG + Rule,87-1,sidewalk - motorway - green_belt,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,1,3,0.7692307692307692,2
+MLP-KG + Rule,87-2,green_belt - motorway - curb_stone,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,1,3,0.7692307692307692,2
+MLP-KG + Rule,88-1,curb_stone - motorway,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,0,3,0.7692307692307692,3
+MLP-KG + Rule,88-2,sidewalk - motorway - curb_stone,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,0,2,0.8461538461538461,2
+MLP-KG + Rule,89-1,motorway - isolation_strip - motorway - curb_stone - motorway - curb_stone - sidewalk,guardrail - motorway - isolation_strip - motorway - curb_stone - sidewalk,5,2,1,0.7692307692307692,1
+MLP-KG + Rule,89-2,green_belt - sidewalk - guardrail,sidewalk - curb_stone - motorway - isolation_strip - motorway - guardrail,2,1,4,0.6153846153846154,3
+MLP-KG + Rule,90-1,curb_stone - motorway - curb_stone - guardrail - curb_stone - guardrail,guardrail - motorway - curb_stone - guardrail,4,2,0,0.7692307692307692,2
+MLP-KG + Rule,90-2,motorway - curb_stone - motorway,guardrail - curb_stone - motorway - guardrail,2,1,2,0.8461538461538461,1
+MLP-KG + Rule,91-1,curb_stone - motorway - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,4,0,1,0.9230769230769231,1
+MLP-KG + Rule,91-2,curb_stone - motorway - curb_stone - motorway - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,4,2,1,0.8461538461538461,1
+MLP-KG + Rule,92-1,curb_stone - motorway,guardrail - curb_stone - motorway - curb_stone - isolation_strip,2,0,3,0.7692307692307692,3
+MLP-KG + Rule,92-2,sidewalk - motorway - curb_stone,isolation_strip - curb_stone - motorway - curb_stone - guardrail,2,1,3,0.7692307692307692,2
+MLP-KG + Rule,93-1,curb_stone - motorway - curb_stone - motorway,guardrail - motorway - curb_stone - isolation_strip,2,2,2,0.8461538461538461,0
+MLP-KG + Rule,93-2,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - guardrail,3,2,1,0.7692307692307692,1
+MLP-KG + Rule,94-1,motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,3,2,1,0.7692307692307692,1
+MLP-KG + Rule,94-2,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - guardrail,3,2,1,0.7692307692307692,1
+MLP-KG + Rule,95-1,motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,3,2,1,0.7692307692307692,1
+MLP-KG + Rule,95-2,curb_stone - motorway,isolation_strip - curb_stone - motorway - guardrail,2,0,2,0.8461538461538461,2
+MLP-KG + Rule,96-1,motorway,guardrail - motorway - curb_stone - sidewalk,1,0,3,0.7692307692307692,3
+MLP-KG + Rule,96-2,sidewalk - motorway,sidewalk - curb_stone - motorway - guardrail,2,0,2,0.8461538461538461,2
+MLP-KG + Rule,97-1,motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,motorway - guardrail - motorway - curb_stone - isolation_strip,3,2,2,0.8461538461538461,0
+MLP-KG + Rule,97-2,curb_stone - isolation_strip - motorway,isolation_strip - curb_stone - motorway - guardrail - motorway,3,0,2,0.7692307692307692,2
+MLP-KG + Rule,98-1,isolation_strip - motorway - isolation_strip - motorway,isolation_strip - motorway - isolation_strip,3,1,0,0.9230769230769231,1
+MLP-KG + Rule,98-2,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway - isolation_strip,isolation_strip - motorway - isolation_strip,3,3,0,0.7692307692307692,3
+MLP-KG + Rule,99-1,curb_stone - green_belt - sidewalk - green_belt - motorway,sidewalk - curb_stone - motorway - sidewalk,3,2,1,0.6923076923076923,1
+MLP-KG + Rule,99-2,motorway - curb_stone - motorway - sidewalk - curb_stone,sidewalk - motorway - curb_stone - sidewalk,3,2,1,0.7692307692307692,1
+MLP-KG + Rule,100-1,motorway - curb_stone - sidewalk - curb_stone - sidewalk,motorway - curb_stone - sidewalk,3,2,0,0.8461538461538461,2
+MLP-KG + Rule,100-2,green_belt - sidewalk - green_belt - sidewalk - curb_stone - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,3,1,0.6923076923076923,2
+MLP-KG + Rule,101-1,curb_stone - sidewalk - motorway - sidewalk - isolation_strip - sidewalk - isolation_strip,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,3,1,0.6153846153846154,2
+MLP-KG + Rule,101-2,isolation_strip - motorway - curb_stone - sidewalk - curb_stone,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,1,1,0.7692307692307692,0
+MLP-KG + Rule,102-1,isolation_strip - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - isolation_strip,4,2,0,0.7692307692307692,2
+MLP-KG + Rule,102-2,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - isolation_strip,4,1,0,0.7692307692307692,1
+MLP-KG + Rule,103-1,curb_stone - isolation_strip - curb_stone - motorway,guardrail - curb_stone - motorway - sidewalk,2,2,2,0.7692307692307692,0
+MLP-KG + Rule,103-2,motorway - sidewalk - motorway - curb_stone,sidewalk - curb_stone - motorway - guardrail,3,1,1,0.7692307692307692,0
+MLP-KG + Rule,104-1,curb_stone - motorway,guardrail - curb_stone - motorway - sidewalk,2,0,2,0.8461538461538461,2
+MLP-KG + Rule,104-2,motorway - isolation_strip - curb_stone,sidewalk - motorway - curb_stone - guardrail,2,1,2,0.7692307692307692,1
+MLP-KG + Rule,105-1,curb_stone - motorway - curb_stone - motorway,guardrail - curb_stone - motorway - curb_stone - isolation_strip,3,1,2,0.8461538461538461,1
+MLP-KG + Rule,105-2,motorway - curb_stone - isolation_strip - curb_stone - isolation_strip,motorway - curb_stone - guardrail,2,3,1,0.7692307692307692,2
+MLP-KG + Rule,106-1,motorway - isolation_strip - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,3,1,1,0.8461538461538461,0
+MLP-KG + Rule,106-2,isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - guardrail,3,0,1,0.9230769230769231,1
+MLP-KG + Rule,107-1,motorway - guardrail - motorway,motorway - guardrail - motorway - sidewalk,3,0,1,0.9230769230769231,1
+MLP-KG + Rule,107-2,motorway - guardrail - motorway,motorway - guardrail - motorway,3,0,0,1.0,0
+MLP-KG + Rule,108-1,sidewalk,motorway - guardrail,0,1,2,0.8461538461538461,1
+MLP-KG + Rule,108-2,motorway,sidewalk - guardrail - motorway,1,0,2,0.8461538461538461,2
+MLP-KG + Rule,109-1,motorway,sidewalk - motorway - curb_stone - sidewalk,1,0,3,0.7692307692307692,3
+MLP-KG + Rule,109-2,sidewalk - motorway,sidewalk - curb_stone - motorway - sidewalk,2,0,2,0.8461538461538461,2
+MLP-KG + Rule,110-1,sidewalk - motorway,sidewalk - curb_stone - motorway - sidewalk,2,0,2,0.8461538461538461,2
+MLP-KG + Rule,110-2,curb_stone - sidewalk - motorway - sidewalk - motorway - isolation_strip - curb_stone,sidewalk - motorway - curb_stone - isolation_strip,4,3,0,0.6923076923076923,3
+MLP-KG + Rule,111-1,motorway,motorway - green_belt,1,0,1,0.9230769230769231,1
+MLP-KG + Rule,111-2,curb_stone - motorway,green_belt - motorway,1,1,1,0.9230769230769231,0
+MLP-KG + Rule,114-1,curb_stone - motorway,sidewalk - motorway - curb_stone - sidewalk,2,0,2,0.7692307692307692,2
+MLP-KG + Rule,114-2,motorway,sidewalk - motorway - sidewalk,1,0,2,0.8461538461538461,2
+MLP-KG + Rule,115-1,isolation_strip - motorway - isolation_strip - motorway,isolation_strip - motorway - isolation_strip,3,1,0,0.9230769230769231,1
+MLP-KG + Rule,115-2,isolation_strip - curb_stone - isolation_strip - curb_stone - motorway - isolation_strip,sidewalk - curb_stone - motorway - isolation_strip,3,3,1,0.7692307692307692,2
+MLP-KG + CTC,1-1,motorway - guardrail - motorway - curb_stone - guardrail - bicycle_lane,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - bicycle_lane,3,3,3,0.7692307692307692,0
+MLP-KG + CTC,1-2,green_belt - curb_stone - motorway - guardrail - motorway,isolation_strip - curb_stone - motorway,2,3,1,0.7692307692307692,2
+MLP-KG + CTC,2-1,curb_stone - motorway - guardrail - motorway - bicycle_lane,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,3,3,0.6923076923076923,0
+MLP-KG + CTC,2-2,sidewalk - motorway - curb_stone - guardrail - isolation_strip,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,2,2,0.7692307692307692,0
+MLP-KG + CTC,3-1,motorway - curb_stone - guardrail - sidewalk - green_belt,curb_stone - motorway - curb_stone,2,3,1,0.6923076923076923,2
+MLP-KG + CTC,3-2,green_belt - curb_stone - motorway - curb_stone - guardrail,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,3,2,2,0.8461538461538461,0
+MLP-KG + CTC,4-1,guardrail - curb_stone - motorway,guardrail - motorway - curb_stone - isolation_strip,3,0,1,0.8461538461538461,1
+MLP-KG + CTC,4-2,green_belt - curb_stone - motorway - curb_stone - guardrail,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,3,2,2,0.7692307692307692,0
+MLP-KG + CTC,5-1,motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,0,2,0.8461538461538461,2
+MLP-KG + CTC,5-2,sidewalk - curb_stone - motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,5,0,0,1.0,0
+MLP-KG + CTC,6-1,motorway - curb_stone - guardrail,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,1,3,0.7692307692307692,2
+MLP-KG + CTC,6-2,curb_stone - motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,0,1,0.9230769230769231,1
+MLP-KG + CTC,7-1,curb_stone - motorway - curb_stone - sidewalk - green_belt,motorway - curb_stone - sidewalk,3,2,0,0.8461538461538461,2
+MLP-KG + CTC,7-2,green_belt - curb_stone - motorway - curb_stone - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,2,1,0.8461538461538461,1
+MLP-KG + CTC,8-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,1,0,0.9230769230769231,1
+MLP-KG + CTC,8-2,guardrail - curb_stone - motorway - curb_stone - isolation_strip,motorway - curb_stone - isolation_strip,3,2,0,0.8461538461538461,2
+MLP-KG + CTC,9-1,sidewalk - curb_stone - motorway - curb_stone,sidewalk - motorway - sidewalk,2,2,1,0.8461538461538461,1
+MLP-KG + CTC,9-2,curb_stone - motorway - guardrail - motorway - curb_stone,sidewalk - motorway - sidewalk,1,4,2,0.6923076923076923,2
+MLP-KG + CTC,10-1,guardrail - curb_stone - motorway - curb_stone - isolation_strip - bicycle_lane,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,4,2,1,0.8461538461538461,1
+MLP-KG + CTC,10-2,sidewalk - motorway - isolation_strip - curb_stone - motorway - curb_stone - guardrail,motorway - curb_stone - isolation_strip,3,4,0,0.6153846153846154,4
+MLP-KG + CTC,11-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,1,0,0.9230769230769231,1
+MLP-KG + CTC,11-2,motorway - guardrail - curb_stone - motorway - curb_stone,sidewalk - motorway - curb_stone - isolation_strip,2,3,2,0.6923076923076923,1
+MLP-KG + CTC,12-1,curb_stone - motorway - curb_stone - guardrail,sidewalk - motorway - sidewalk,1,3,2,0.7692307692307692,1
+MLP-KG + CTC,12-2,sidewalk - curb_stone - sidewalk - motorway,sidewalk - motorway - sidewalk,3,1,0,0.8461538461538461,1
+MLP-KG + CTC,13-1,sidewalk - curb_stone - motorway - curb_stone,sidewalk - curb_stone - motorway - guardrail,3,1,1,0.9230769230769231,0
+MLP-KG + CTC,13-2,curb_stone - motorway - curb_stone - isolation_strip - sidewalk,sidewalk - motorway - sidewalk,2,3,1,0.7692307692307692,2
+MLP-KG + CTC,14-1,guardrail - curb_stone - motorway - guardrail,sidewalk - curb_stone - motorway,2,2,1,0.8461538461538461,1
+MLP-KG + CTC,14-2,guardrail - curb_stone - motorway - guardrail,motorway - curb_stone - sidewalk,2,2,1,0.7692307692307692,1
+MLP-KG + CTC,15-1,green_belt - curb_stone - motorway - guardrail - motorway,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,2,3,3,0.7692307692307692,0
+MLP-KG + CTC,15-2,green_belt - guardrail - curb_stone - motorway - curb_stone - green_belt,green_belt - sidewalk - curb_stone - motorway - green_belt,4,2,1,0.8461538461538461,1
+MLP-KG + CTC,16-1,curb_stone - motorway - curb_stone - guardrail,motorway,1,3,0,0.7692307692307692,3
+MLP-KG + CTC,16-2,guardrail - motorway - curb_stone - guardrail,motorway - curb_stone - isolation_strip,2,2,1,0.8461538461538461,1
+MLP-KG + CTC,17-1,green_belt - isolation_strip - curb_stone - motorway - curb_stone - motorway - guardrail - motorway,guardrail - motorway - curb_stone - isolation_strip - bicycle_lane,4,4,1,0.5384615384615384,3
+MLP-KG + CTC,17-2,curb_stone - isolation_strip - motorway - curb_stone - guardrail,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,4,1,1,0.7692307692307692,0
+MLP-KG + CTC,18-1,curb_stone - motorway - curb_stone - guardrail - sidewalk - green_belt,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,3,3,2,0.6923076923076923,1
+MLP-KG + CTC,18-2,guardrail - curb_stone - motorway - curb_stone - guardrail,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,3,2,2,0.8461538461538461,0
+MLP-KG + CTC,19-1,guardrail - curb_stone - motorway - curb_stone,motorway - curb_stone - isolation_strip,2,2,1,0.7692307692307692,1
+MLP-KG + CTC,19-2,bicycle_lane - motorway - curb_stone,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,1,3,0.7692307692307692,2
+MLP-KG + CTC,20-1,sidewalk - motorway - curb_stone - guardrail - bicycle_lane,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,2,2,0.7692307692307692,0
+MLP-KG + CTC,20-2,curb_stone - motorway - sidewalk - motorway - sidewalk,motorway - curb_stone - sidewalk,3,2,0,0.7692307692307692,2
+MLP-KG + CTC,21-1,guardrail - curb_stone - motorway - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,1,0,0.9230769230769231,1
+MLP-KG + CTC,21-2,curb_stone - motorway - curb_stone - isolation_strip - guardrail,isolation_strip - curb_stone - motorway - guardrail,4,1,0,0.7692307692307692,1
+MLP-KG + CTC,65-1,curb_stone - motorway - curb_stone - guardrail,guardrail - motorway - curb_stone - isolation_strip - bicycle_lane,3,1,2,0.7692307692307692,1
+MLP-KG + CTC,65-2,motorway - guardrail - motorway - curb_stone,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,3,1,2,0.6923076923076923,1
+MLP-KG + CTC,66-1,motorway - curb_stone - motorway - sidewalk,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,2,2,3,0.7692307692307692,1
+MLP-KG + CTC,66-2,motorway - guardrail - motorway,sidewalk - motorway - curb_stone - isolation_strip,1,2,3,0.7692307692307692,1
+MLP-KG + CTC,69-1,guardrail - curb_stone - motorway - guardrail - motorway,guardrail - motorway,2,3,0,0.7692307692307692,3
+MLP-KG + CTC,69-2,motorway - curb_stone - motorway,motorway - guardrail,1,2,1,0.8461538461538461,1
+MLP-KG + CTC,72-1,green_belt - curb_stone - motorway - guardrail - motorway - curb_stone,guardrail - motorway - curb_stone - isolation_strip,3,3,1,0.6923076923076923,2
+MLP-KG + CTC,72-2,isolation_strip - curb_stone - motorway - curb_stone - guardrail - isolation_strip,isolation_strip - curb_stone - motorway - guardrail,4,2,0,0.8461538461538461,2
+MLP-KG + CTC,82-1,green_belt - motorway - curb_stone - isolation_strip - guardrail - isolation_strip - guardrail,guardrail - motorway - curb_stone - isolation_strip,4,3,0,0.6923076923076923,3
+MLP-KG + CTC,82-2,guardrail - curb_stone - motorway - curb_stone,motorway - guardrail,2,2,0,0.7692307692307692,2
+MLP-KG + CTC,85-1,sidewalk - isolation_strip - curb_stone - motorway - curb_stone - guardrail,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.6923076923076923,2
+MLP-KG + CTC,85-2,curb_stone - motorway - curb_stone - isolation_strip - motorway - sidewalk,isolation_strip - curb_stone - motorway - guardrail,3,3,1,0.6923076923076923,2
+MLP-KG + CTC,86-1,sidewalk - curb_stone - motorway - curb_stone - green_belt,motorway - curb_stone - isolation_strip,2,3,1,0.7692307692307692,2
+MLP-KG + CTC,86-2,green_belt - curb_stone - motorway - curb_stone - sidewalk,isolation_strip - curb_stone - motorway,2,3,1,0.7692307692307692,2
+MLP-KG + CTC,87-1,sidewalk - motorway - guardrail - sidewalk - green_belt,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,2,2,0.7692307692307692,0
+MLP-KG + CTC,87-2,green_belt - guardrail - motorway - curb_stone - guardrail,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,3,3,0.7692307692307692,0
+MLP-KG + CTC,88-1,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - motorway,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,3,2,0.7692307692307692,1
+MLP-KG + CTC,88-2,motorway - guardrail - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,3,3,0.7692307692307692,0
+MLP-KG + CTC,89-1,motorway - curb_stone - motorway - curb_stone - isolation_strip - sidewalk,guardrail - motorway - isolation_strip - motorway - curb_stone - sidewalk,5,1,1,0.7692307692307692,0
+MLP-KG + CTC,89-2,green_belt - motorway - curb_stone - guardrail,sidewalk - curb_stone - motorway - isolation_strip - motorway - guardrail,3,1,3,0.6923076923076923,2
+MLP-KG + CTC,90-1,guardrail - curb_stone - motorway - curb_stone - guardrail - curb_stone - motorway,guardrail - motorway - curb_stone - guardrail,4,3,0,0.7692307692307692,3
+MLP-KG + CTC,90-2,curb_stone - motorway - curb_stone - guardrail,guardrail - curb_stone - motorway - guardrail,3,1,1,0.8461538461538461,0
+MLP-KG + CTC,91-1,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,0,0,1.0,0
+MLP-KG + CTC,91-2,guardrail - curb_stone - motorway - curb_stone - isolation_strip - sidewalk - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,2,0,0.7692307692307692,2
+MLP-KG + CTC,92-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail,guardrail - curb_stone - motorway - curb_stone - isolation_strip,5,0,0,0.8461538461538461,0
+MLP-KG + CTC,92-2,sidewalk - motorway - guardrail - motorway - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - guardrail,4,2,1,0.6923076923076923,1
+MLP-KG + CTC,93-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail,guardrail - motorway - curb_stone - isolation_strip,4,1,0,0.7692307692307692,1
+MLP-KG + CTC,93-2,isolation_strip - curb_stone - motorway - curb_stone - guardrail - isolation_strip,isolation_strip - curb_stone - motorway - guardrail,4,2,0,0.8461538461538461,2
+MLP-KG + CTC,94-1,guardrail - curb_stone - motorway - curb_stone - guardrail - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.8461538461538461,2
+MLP-KG + CTC,94-2,isolation_strip - sidewalk - curb_stone - motorway - curb_stone - guardrail,isolation_strip - curb_stone - motorway - guardrail,4,2,0,0.8461538461538461,2
+MLP-KG + CTC,95-1,curb_stone - motorway - curb_stone - guardrail - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,1,0,0.8461538461538461,1
+MLP-KG + CTC,95-2,isolation_strip - curb_stone - motorway - curb_stone - guardrail,isolation_strip - curb_stone - motorway - guardrail,4,1,0,0.9230769230769231,1
+MLP-KG + CTC,96-1,motorway - curb_stone - guardrail - bicycle_lane,guardrail - motorway - curb_stone - sidewalk,3,1,1,0.7692307692307692,0
+MLP-KG + CTC,96-2,sidewalk - motorway - curb_stone - guardrail - isolation_strip,sidewalk - curb_stone - motorway - guardrail,4,1,0,0.7692307692307692,1
+MLP-KG + CTC,97-1,motorway - guardrail - curb_stone - motorway - curb_stone - guardrail - isolation_strip,motorway - guardrail - motorway - curb_stone - isolation_strip,5,2,0,0.8461538461538461,2
+MLP-KG + CTC,97-2,isolation_strip - curb_stone - motorway - guardrail - motorway - sidewalk,isolation_strip - curb_stone - motorway - guardrail - motorway,5,1,0,0.9230769230769231,1
+MLP-KG + CTC,98-1,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - motorway - sidewalk,isolation_strip - motorway - isolation_strip,3,4,0,0.6923076923076923,4
+MLP-KG + CTC,98-2,guardrail - curb_stone - motorway - curb_stone - isolation_strip,isolation_strip - motorway - isolation_strip,2,3,1,0.7692307692307692,2
+MLP-KG + CTC,99-1,green_belt - sidewalk - curb_stone - motorway,sidewalk - curb_stone - motorway - sidewalk,3,1,1,0.8461538461538461,0
+MLP-KG + CTC,99-2,motorway - guardrail - motorway - sidewalk,sidewalk - motorway - curb_stone - sidewalk,2,2,2,0.7692307692307692,0
+MLP-KG + CTC,100-1,motorway - guardrail - motorway - guardrail - sidewalk,motorway - curb_stone - sidewalk,2,3,1,0.7692307692307692,2
+MLP-KG + CTC,100-2,green_belt - motorway - isolation_strip - curb_stone - motorway - guardrail - sidewalk - green_belt,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,5,2,0.6153846153846154,3
+MLP-KG + CTC,101-1,sidewalk - curb_stone - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,1,1,0.9230769230769231,0
+MLP-KG + CTC,101-2,isolation_strip - curb_stone - motorway - guardrail - motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,3,1,0.7692307692307692,2
+MLP-KG + CTC,102-1,isolation_strip - curb_stone - motorway - guardrail - motorway - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - isolation_strip,4,3,0,0.7692307692307692,3
+MLP-KG + CTC,102-2,guardrail - curb_stone - motorway - guardrail - motorway,isolation_strip - curb_stone - motorway - isolation_strip,2,3,2,0.7692307692307692,1
+MLP-KG + CTC,103-1,isolation_strip - curb_stone - motorway - guardrail - motorway - sidewalk,guardrail - curb_stone - motorway - sidewalk,4,2,0,0.7692307692307692,2
+MLP-KG + CTC,103-2,sidewalk - curb_stone - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - guardrail,3,2,1,0.8461538461538461,1
+MLP-KG + CTC,104-1,curb_stone - motorway - curb_stone - guardrail,guardrail - curb_stone - motorway - sidewalk,3,1,1,0.7692307692307692,0
+MLP-KG + CTC,104-2,sidewalk - motorway - guardrail - motorway - curb_stone - guardrail,sidewalk - motorway - curb_stone - guardrail,4,2,0,0.8461538461538461,2
+MLP-KG + CTC,105-1,curb_stone - motorway - curb_stone - guardrail,guardrail - curb_stone - motorway - curb_stone - isolation_strip,4,0,1,0.8461538461538461,1
+MLP-KG + CTC,105-2,motorway - curb_stone - guardrail - isolation_strip,motorway - curb_stone - guardrail,3,1,0,0.9230769230769231,1
+MLP-KG + CTC,106-1,guardrail - curb_stone - motorway - curb_stone - isolation_strip - curb_stone,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.8461538461538461,2
+MLP-KG + CTC,106-2,isolation_strip - curb_stone - motorway - curb_stone - guardrail - isolation_strip,isolation_strip - curb_stone - motorway - guardrail,4,2,0,0.8461538461538461,2
+MLP-KG + CTC,107-1,sidewalk - motorway - guardrail - motorway - curb_stone,motorway - guardrail - motorway - sidewalk,4,1,0,0.8461538461538461,1
+MLP-KG + CTC,107-2,green_belt - sidewalk - motorway,motorway - guardrail - motorway,1,2,2,0.8461538461538461,0
+MLP-KG + CTC,108-1,curb_stone - motorway - curb_stone - sidewalk,motorway - guardrail,1,3,1,0.7692307692307692,2
+MLP-KG + CTC,108-2,motorway - guardrail - motorway,sidewalk - guardrail - motorway,2,1,1,0.9230769230769231,0
+MLP-KG + CTC,109-1,motorway - curb_stone - guardrail,sidewalk - motorway - curb_stone - sidewalk,2,1,2,0.8461538461538461,1
+MLP-KG + CTC,109-2,sidewalk - curb_stone - motorway - curb_stone - guardrail,sidewalk - curb_stone - motorway - sidewalk,3,2,1,0.8461538461538461,1
+MLP-KG + CTC,110-1,sidewalk - curb_stone - motorway - curb_stone - guardrail,sidewalk - curb_stone - motorway - sidewalk,3,2,1,0.8461538461538461,1
+MLP-KG + CTC,110-2,motorway - isolation_strip - motorway - curb_stone - isolation_strip - motorway,sidewalk - motorway - curb_stone - isolation_strip,3,3,1,0.7692307692307692,2
+MLP-KG + CTC,111-1,curb_stone - motorway - guardrail - motorway - curb_stone,motorway - green_belt,1,4,1,0.6923076923076923,3
+MLP-KG + CTC,111-2,curb_stone - motorway - guardrail - motorway - curb_stone,green_belt - motorway,1,4,1,0.6923076923076923,3
+MLP-KG + CTC,114-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail,sidewalk - motorway - curb_stone - sidewalk,2,3,2,0.7692307692307692,1
+MLP-KG + CTC,114-2,curb_stone - motorway - curb_stone - guardrail,sidewalk - motorway - sidewalk,1,3,2,0.7692307692307692,1
+MLP-KG + CTC,115-1,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - motorway - sidewalk,isolation_strip - motorway - isolation_strip,3,4,0,0.6923076923076923,4
+MLP-KG + CTC,115-2,guardrail - curb_stone - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - isolation_strip,3,2,1,0.8461538461538461,1
+Proposed,1-1,sidewalk - motorway - guardrail - motorway - sidewalk - curb_stone - isolation_strip - bicycle_lane,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - bicycle_lane,4,4,2,0.6923076923076923,2
+Proposed,1-2,green_belt - isolation_strip - green_belt - sidewalk - curb_stone - motorway,isolation_strip - curb_stone - motorway,3,3,0,0.7692307692307692,3
+Proposed,2-1,curb_stone - motorway - sidewalk - guardrail - bicycle_lane,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,2,2,0.6923076923076923,0
+Proposed,2-2,sidewalk - motorway - sidewalk - curb_stone - guardrail - isolation_strip,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,2,1,0.6923076923076923,1
+Proposed,3-1,motorway - curb_stone - guardrail - sidewalk - green_belt,curb_stone - motorway - curb_stone,2,3,1,0.6923076923076923,2
+Proposed,3-2,green_belt - curb_stone - motorway - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,4,1,1,0.9230769230769231,0
+Proposed,4-1,guardrail - motorway - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,0,0,1.0,0
+Proposed,4-2,green_belt - curb_stone - motorway - curb_stone - guardrail,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,3,2,2,0.7692307692307692,0
+Proposed,5-1,sidewalk - curb_stone - motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,5,0,0,1.0,0
+Proposed,5-2,sidewalk - curb_stone - motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,5,0,0,1.0,0
+Proposed,6-1,sidewalk - curb_stone - motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,5,0,0,1.0,0
+Proposed,6-2,sidewalk - curb_stone - motorway - curb_stone - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,5,0,0,1.0,0
+Proposed,7-1,motorway - curb_stone - sidewalk,motorway - curb_stone - sidewalk,3,0,0,1.0,0
+Proposed,7-2,green_belt - curb_stone - sidewalk - motorway - sidewalk - motorway - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,3,1,0.6923076923076923,2
+Proposed,8-1,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,0,0,1.0,0
+Proposed,8-2,motorway - curb_stone - isolation_strip,motorway - curb_stone - isolation_strip,3,0,0,1.0,0
+Proposed,9-1,sidewalk - motorway - sidewalk,sidewalk - motorway - sidewalk,3,0,0,1.0,0
+Proposed,9-2,sidewalk - motorway - sidewalk,sidewalk - motorway - sidewalk,3,0,0,1.0,0
+Proposed,10-1,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,0,0,1.0,0
+Proposed,10-2,motorway - curb_stone - isolation_strip,motorway - curb_stone - isolation_strip,3,0,0,1.0,0
+Proposed,11-1,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,0,0,1.0,0
+Proposed,11-2,sidewalk - motorway - curb_stone - isolation_strip,sidewalk - motorway - curb_stone - isolation_strip,4,0,0,1.0,0
+Proposed,12-1,sidewalk - motorway - sidewalk,sidewalk - motorway - sidewalk,3,0,0,1.0,0
+Proposed,12-2,sidewalk - motorway - sidewalk,sidewalk - motorway - sidewalk,3,0,0,1.0,0
+Proposed,13-1,sidewalk - curb_stone - motorway - guardrail,sidewalk - curb_stone - motorway - guardrail,4,0,0,1.0,0
+Proposed,13-2,sidewalk - motorway - sidewalk,sidewalk - motorway - sidewalk,3,0,0,1.0,0
+Proposed,14-1,sidewalk - curb_stone - motorway,sidewalk - curb_stone - motorway,3,0,0,1.0,0
+Proposed,14-2,motorway - curb_stone - sidewalk,motorway - curb_stone - sidewalk,3,0,0,1.0,0
+Proposed,15-1,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,0,0,1.0,0
+Proposed,15-2,green_belt - sidewalk - curb_stone - motorway - green_belt,green_belt - sidewalk - curb_stone - motorway - green_belt,5,0,0,1.0,0
+Proposed,16-1,motorway,motorway,1,0,0,1.0,0
+Proposed,16-2,motorway - curb_stone - isolation_strip,motorway - curb_stone - isolation_strip,3,0,0,1.0,0
+Proposed,17-1,green_belt - isolation_strip - curb_stone - motorway - curb_stone - motorway - guardrail - motorway - isolation_strip,guardrail - motorway - curb_stone - isolation_strip - bicycle_lane,4,5,1,0.46153846153846156,4
+Proposed,17-2,curb_stone - isolation_strip - motorway - curb_stone - guardrail,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,4,1,1,0.7692307692307692,0
+Proposed,18-1,isolation_strip - curb_stone - isolation_strip - motorway - isolation_strip - curb_stone - guardrail - sidewalk - green_belt,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,4,0,0.6153846153846154,4
+Proposed,18-2,isolation_strip - curb_stone - isolation_strip - motorway - isolation_strip - curb_stone - guardrail,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,2,0,0.7692307692307692,2
+Proposed,19-1,guardrail - curb_stone - motorway - curb_stone,motorway - curb_stone - isolation_strip,2,2,1,0.7692307692307692,1
+Proposed,19-2,bicycle_lane - motorway - curb_stone,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,1,3,0.7692307692307692,2
+Proposed,20-1,sidewalk - motorway - curb_stone - guardrail - bicycle_lane,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,2,2,0.7692307692307692,0
+Proposed,20-2,curb_stone - green_belt - motorway - sidewalk,motorway - curb_stone - sidewalk,3,1,0,0.7692307692307692,1
+Proposed,21-1,guardrail - curb_stone - motorway - curb_stone - motorway - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,3,0,0.7692307692307692,3
+Proposed,21-2,sidewalk - motorway - curb_stone - isolation_strip - guardrail,isolation_strip - curb_stone - motorway - guardrail,4,1,0,0.7692307692307692,1
+Proposed,65-1,curb_stone - motorway - curb_stone - isolation_strip - bicycle_lane - guardrail,guardrail - motorway - curb_stone - isolation_strip - bicycle_lane,5,1,0,0.8461538461538461,1
+Proposed,65-2,motorway - curb_stone - motorway - sidewalk,bicycle_lane - isolation_strip - curb_stone - motorway - guardrail,2,2,3,0.7692307692307692,1
+Proposed,66-1,motorway - curb_stone - motorway - sidewalk,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,2,2,3,0.7692307692307692,1
+Proposed,66-2,green_belt - isolation_strip - motorway,sidewalk - motorway - curb_stone - isolation_strip,2,1,2,0.6923076923076923,1
+Proposed,69-1,sidewalk - curb_stone - motorway,guardrail - motorway,1,2,1,0.8461538461538461,1
+Proposed,69-2,motorway - curb_stone,motorway - guardrail,1,1,1,0.9230769230769231,0
+Proposed,72-1,green_belt - isolation_strip - curb_stone - motorway - sidewalk - motorway - guardrail - curb_stone - bicycle_lane - sidewalk,guardrail - motorway - curb_stone - isolation_strip,4,6,0,0.3846153846153846,6
+Proposed,72-2,isolation_strip - curb_stone - isolation_strip - curb_stone - guardrail - bicycle_lane - motorway,isolation_strip - curb_stone - motorway - guardrail,4,3,0,0.6923076923076923,3
+Proposed,82-1,green_belt - guardrail - motorway - curb_stone - isolation_strip - guardrail,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.8461538461538461,2
+Proposed,82-2,isolation_strip - curb_stone - motorway - curb_stone,motorway - guardrail,1,3,1,0.7692307692307692,2
+Proposed,85-1,sidewalk - isolation_strip - curb_stone - motorway - curb_stone - guardrail,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.6923076923076923,2
+Proposed,85-2,curb_stone - motorway - curb_stone - isolation_strip - motorway - sidewalk,isolation_strip - curb_stone - motorway - guardrail,3,3,1,0.6923076923076923,2
+Proposed,86-1,bicycle_lane - sidewalk - curb_stone - green_belt - motorway - green_belt,motorway - curb_stone - isolation_strip,2,4,1,0.6153846153846154,3
+Proposed,86-2,green_belt - curb_stone - motorway - curb_stone - sidewalk,isolation_strip - curb_stone - motorway,2,3,1,0.7692307692307692,2
+Proposed,87-1,sidewalk - curb_stone - motorway - guardrail - sidewalk - green_belt,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,2,1,0.8461538461538461,1
+Proposed,87-2,green_belt - guardrail - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - curb_stone - sidewalk,2,3,3,0.7692307692307692,0
+Proposed,88-1,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip - guardrail - sidewalk,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,3,1,0.7692307692307692,2
+Proposed,88-2,curb_stone - sidewalk - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,1,1,0.7692307692307692,0
+Proposed,89-1,motorway - isolation_strip - motorway - curb_stone - motorway - curb_stone - sidewalk,guardrail - motorway - isolation_strip - motorway - curb_stone - sidewalk,5,2,1,0.7692307692307692,1
+Proposed,89-2,green_belt - motorway - curb_stone - isolation_strip - sidewalk - guardrail,sidewalk - curb_stone - motorway - isolation_strip - motorway - guardrail,5,1,1,0.6923076923076923,0
+Proposed,90-1,curb_stone - motorway - curb_stone - guardrail - isolation_strip - curb_stone - motorway - guardrail,guardrail - motorway - curb_stone - guardrail,4,4,0,0.6153846153846154,4
+Proposed,90-2,curb_stone - motorway,guardrail - curb_stone - motorway - guardrail,2,0,2,0.8461538461538461,2
+Proposed,91-1,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,0,0,1.0,0
+Proposed,91-2,guardrail - curb_stone - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip - sidewalk,isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,5,3,0,0.6923076923076923,3
+Proposed,92-1,bicycle_lane - isolation_strip - curb_stone - motorway - curb_stone,guardrail - curb_stone - motorway - curb_stone - isolation_strip,4,1,1,0.7692307692307692,0
+Proposed,92-2,sidewalk - curb_stone - motorway - curb_stone - isolation_strip,isolation_strip - curb_stone - motorway - curb_stone - guardrail,4,1,1,0.8461538461538461,0
+Proposed,93-1,sidewalk - isolation_strip - curb_stone - motorway - curb_stone - motorway,guardrail - motorway - curb_stone - isolation_strip,3,3,1,0.6923076923076923,2
+Proposed,93-2,isolation_strip - curb_stone - isolation_strip - curb_stone - guardrail - bicycle_lane - motorway,isolation_strip - curb_stone - motorway - guardrail,4,3,0,0.6923076923076923,3
+Proposed,94-1,curb_stone - motorway - curb_stone - isolation_strip - guardrail - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.7692307692307692,2
+Proposed,94-2,isolation_strip - sidewalk - isolation_strip - curb_stone - motorway - curb_stone - guardrail,isolation_strip - curb_stone - motorway - guardrail,4,3,0,0.7692307692307692,3
+Proposed,95-1,curb_stone - motorway - curb_stone - isolation_strip - guardrail - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,4,2,0,0.7692307692307692,2
+Proposed,95-2,green_belt - isolation_strip - curb_stone - motorway - bicycle_lane,isolation_strip - curb_stone - motorway - guardrail,3,2,1,0.8461538461538461,1
+Proposed,96-1,motorway - curb_stone - guardrail - bicycle_lane,guardrail - motorway - curb_stone - sidewalk,3,1,1,0.7692307692307692,0
+Proposed,96-2,sidewalk - motorway - curb_stone - guardrail - isolation_strip,sidewalk - curb_stone - motorway - guardrail,4,1,0,0.7692307692307692,1
+Proposed,97-1,motorway - guardrail - curb_stone - isolation_strip - curb_stone - guardrail - isolation_strip,motorway - guardrail - motorway - curb_stone - isolation_strip,4,3,1,0.7692307692307692,2
+Proposed,97-2,curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - guardrail - motorway,3,1,2,0.7692307692307692,1
+Proposed,98-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail - isolation_strip - sidewalk,isolation_strip - motorway - isolation_strip,3,4,0,0.6923076923076923,4
+Proposed,98-2,sidewalk - isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,isolation_strip - motorway - isolation_strip,3,3,0,0.7692307692307692,3
+Proposed,99-1,green_belt - sidewalk - curb_stone - motorway,sidewalk - curb_stone - motorway - sidewalk,3,1,1,0.8461538461538461,0
+Proposed,99-2,motorway - guardrail - motorway - curb_stone - sidewalk - curb_stone,sidewalk - motorway - curb_stone - sidewalk,3,3,1,0.7692307692307692,2
+Proposed,100-1,motorway - guardrail - curb_stone - sidewalk - curb_stone - sidewalk - green_belt,motorway - curb_stone - sidewalk,3,4,0,0.6923076923076923,4
+Proposed,100-2,green_belt - sidewalk - motorway - isolation_strip - curb_stone - motorway - guardrail - sidewalk - green_belt,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,5,1,0.6153846153846154,4
+Proposed,101-1,sidewalk - motorway - curb_stone - bicycle_lane - isolation_strip,sidewalk - curb_stone - motorway - curb_stone - sidewalk,3,2,2,0.7692307692307692,0
+Proposed,101-2,isolation_strip - curb_stone - motorway - curb_stone - guardrail - sidewalk - green_belt,sidewalk - curb_stone - motorway - curb_stone - sidewalk,4,3,1,0.7692307692307692,2
+Proposed,102-1,isolation_strip - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip - guardrail,isolation_strip - curb_stone - motorway - isolation_strip,4,3,0,0.6923076923076923,3
+Proposed,102-2,sidewalk - isolation_strip - curb_stone - isolation_strip - curb_stone - motorway,isolation_strip - curb_stone - motorway - isolation_strip,4,2,0,0.6923076923076923,2
+Proposed,103-1,curb_stone - isolation_strip - curb_stone - motorway - guardrail - sidewalk,guardrail - curb_stone - motorway - sidewalk,4,2,0,0.7692307692307692,2
+Proposed,103-2,green_belt - motorway - sidewalk - curb_stone - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - guardrail,3,4,1,0.6923076923076923,3
+Proposed,104-1,curb_stone - motorway - curb_stone - guardrail,guardrail - curb_stone - motorway - sidewalk,3,1,1,0.7692307692307692,0
+Proposed,104-2,sidewalk - motorway - guardrail - motorway - isolation_strip - curb_stone,sidewalk - motorway - curb_stone - guardrail,4,2,0,0.6923076923076923,2
+Proposed,105-1,curb_stone - motorway - curb_stone - motorway - guardrail,guardrail - curb_stone - motorway - curb_stone - isolation_strip,4,1,1,0.7692307692307692,0
+Proposed,105-2,sidewalk - motorway - curb_stone - isolation_strip - curb_stone - isolation_strip - guardrail,motorway - curb_stone - guardrail,3,4,0,0.6923076923076923,4
+Proposed,106-1,sidewalk - curb_stone - motorway - isolation_strip - curb_stone - isolation_strip,guardrail - motorway - curb_stone - isolation_strip,3,3,1,0.7692307692307692,2
+Proposed,106-2,isolation_strip - curb_stone - motorway - curb_stone - guardrail - bicycle_lane,isolation_strip - curb_stone - motorway - guardrail,4,2,0,0.8461538461538461,2
+Proposed,107-1,sidewalk - motorway - guardrail - motorway - curb_stone,motorway - guardrail - motorway - sidewalk,4,1,0,0.8461538461538461,1
+Proposed,107-2,green_belt - sidewalk - motorway - guardrail - motorway,motorway - guardrail - motorway,3,2,0,0.8461538461538461,2
+Proposed,108-1,guardrail - motorway - curb_stone - sidewalk,motorway - guardrail,2,2,0,0.7692307692307692,2
+Proposed,108-2,sidewalk - motorway,sidewalk - guardrail - motorway,2,0,1,0.9230769230769231,1
+Proposed,109-1,motorway - curb_stone - sidewalk,sidewalk - motorway - curb_stone - sidewalk,3,0,1,0.9230769230769231,1
+Proposed,109-2,sidewalk - curb_stone - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - sidewalk,3,2,1,0.8461538461538461,1
+Proposed,110-1,sidewalk - curb_stone - motorway - curb_stone - guardrail,sidewalk - curb_stone - motorway - sidewalk,3,2,1,0.8461538461538461,1
+Proposed,110-2,curb_stone - sidewalk - green_belt - motorway - curb_stone - isolation_strip - motorway - curb_stone,sidewalk - motorway - curb_stone - isolation_strip,4,4,0,0.6923076923076923,4
+Proposed,111-1,motorway - guardrail - motorway - curb_stone - sidewalk,motorway - green_belt,1,4,1,0.6923076923076923,3
+Proposed,111-2,curb_stone - motorway - guardrail - motorway,green_belt - motorway,1,3,1,0.7692307692307692,2
+Proposed,114-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail,sidewalk - motorway - curb_stone - sidewalk,2,3,2,0.7692307692307692,1
+Proposed,114-2,curb_stone - motorway - curb_stone - guardrail,sidewalk - motorway - sidewalk,1,3,2,0.7692307692307692,1
+Proposed,115-1,isolation_strip - curb_stone - motorway - curb_stone - guardrail - isolation_strip - sidewalk,isolation_strip - motorway - isolation_strip,3,4,0,0.6923076923076923,4
+Proposed,115-2,sidewalk - isolation_strip - curb_stone - motorway - curb_stone - isolation_strip,sidewalk - curb_stone - motorway - isolation_strip,4,2,0,0.8461538461538461,2

@@ -1,0 +1,27 @@
+{
+  "E6": {
+    "seed": 2026,
+    "resamples": 10000,
+    "permutations": 10000,
+    "proposed": "Proposed",
+    "family_size": 10
+  },
+  "E7": {
+    "seed": 2026,
+    "resamples": 10000,
+    "permutations": 10000,
+    "proposed": "Proposed method",
+    "family_size": 8
+  },
+  "E7_2": {
+    "seed": 2026,
+    "resamples": 10000,
+    "permutations": 10000,
+    "proposed": "Proposed method",
+    "comparators": [
+      "DeepLabV3+ + Rule without boundary completion",
+      "SegFormer + Rule without boundary completion"
+    ],
+    "family_size": 4
+  }
+}

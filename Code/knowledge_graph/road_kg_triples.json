@@ -1,0 +1,72 @@
+{
+  "strong_triples": [
+    ["sidewalk", "adjacent_to", "curb_stone"],
+    ["curb_stone", "adjacent_to", "sidewalk"],
+
+    ["curb_stone", "adjacent_to", "motorway"],
+    ["motorway", "adjacent_to", "curb_stone"],
+
+    ["isolation_strip", "adjacent_to", "curb_stone"],
+    ["curb_stone", "adjacent_to", "isolation_strip"],
+
+    ["motorway", "adjacent_to", "isolation_strip"],
+    ["isolation_strip", "adjacent_to", "motorway"],
+
+    ["green_belt", "adjacent_to", "sidewalk"],
+    ["sidewalk", "adjacent_to", "green_belt"],
+
+    ["green_belt", "adjacent_to", "curb_stone"],
+    ["curb_stone", "adjacent_to", "green_belt"],
+
+    ["guardrail", "adjacent_to", "motorway"],
+    ["motorway", "adjacent_to", "guardrail"],
+
+    ["bicycle_lane", "adjacent_to", "curb_stone"],
+    ["curb_stone", "adjacent_to", "bicycle_lane"],
+
+    ["lane_line", "inside_of", "motorway"],
+    ["lane_line", "inside_of", "bicycle_lane"],
+
+    ["tree", "inside_of", "green_belt"]
+  ],
+
+  "weak_triples": [
+    ["sidewalk", "left_of", "curb_stone"],
+    ["curb_stone", "left_of", "motorway"],
+    ["curb_stone", "left_of", "isolation_strip"],
+    ["green_belt", "left_of", "sidewalk"],
+    ["bicycle_lane", "left_of", "curb_stone"],
+    ["motorway", "left_of", "guardrail"],
+
+    ["sidewalk", "two_step_to", "motorway"],
+    ["green_belt", "two_step_to", "curb_stone"],
+    ["isolation_strip", "two_step_to", "motorway"],
+    ["bicycle_lane", "two_step_to", "motorway"],
+    ["sidewalk", "two_step_to", "isolation_strip"]
+  ],
+
+  "low_confidence_triples": [
+    ["sidewalk", "adjacent_to", "motorway"],
+    ["motorway", "adjacent_to", "sidewalk"],
+
+    ["green_belt", "adjacent_to", "motorway"],
+    ["motorway", "adjacent_to", "green_belt"],
+
+    ["guardrail", "adjacent_to", "sidewalk"],
+    ["sidewalk", "adjacent_to", "guardrail"],
+
+    ["green_belt", "left_of", "motorway"],
+    ["motorway", "left_of", "green_belt"]
+  ],
+
+  "metadata": {
+    "version": "v1",
+    "description": "Road structure knowledge graph triples derived from curated unique structure chains and supplemented with domain priors for containment relations.",
+    "relation_definition": {
+      "adjacent_to": "Two structure classes are usually directly adjacent in cross-sectional organization.",
+      "left_of": "The head class usually appears on the left side of the tail class in a cross-sectional chain.",
+      "inside_of": "The head class is usually contained in or belongs to the tail class.",
+      "two_step_to": "The head and tail classes are commonly connected with one intermediate structure in the chain."
+    }
+  }
+}
