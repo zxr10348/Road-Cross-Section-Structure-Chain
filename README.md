@@ -11,8 +11,7 @@ Selected evaluation code and results for *Knowledge Graph-Guided Road Cross-Sect
 
 ## Dataset
 
-Zenodo: [10.5281/zenodo.25236811](https://doi.org/10.5281/zenodo.25236811). The DOI has been reserved; the annotation release is pending publication.
-
+The reference structure chain annotations are publicly available through Zenodo: [10.5281/zenodo.25236811](https://doi.org/10.5281/zenodo.25236811).
 The release contains reference structure chains for 110 evaluation images, class mappings, evaluation image IDs, and 55 road-scene pairs. Original images, semantic masks, and training and validation datasets are not included.
 
 ## Usage
@@ -23,7 +22,7 @@ Install the dependencies from the repository root:
 python -m pip install -r requirements.txt
 ```
 
-After publication, download `annotations.zip` from Zenodo and extract its contents into `Dataset/Evaluation110/` relative to the repository root. The directory should contain `structure_chains/` and `scene_pairs.csv`. Keep the original filenames.
+Download `annotations.zip` from Zenodo and extract its contents into `Dataset/Evaluation110/` relative to the repository root. The directory should contain `structure_chains/` and `scene_pairs.csv`. Keep the original filenames.
 
 ```bash
 python Code/evaluate.py --output outputs/evaluation
