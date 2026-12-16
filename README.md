@@ -4,56 +4,34 @@ Selected evaluation code and results for *Knowledge Graph-Guided Road Cross-Sect
 
 ## Repository contents
 
-- `Code/knowledge_graph/road_kg_triples.json`: knowledge-graph triples.
-- `Code/evaluate.py` and `Code/metrics_core.py`: structure-chain evaluation.
-- `Code/statistics.py` and `Code/config/statistics_profiles.json`: scene-level bootstrap confidence intervals and paired significance tests.
-- `Code/results/`: per-image predictions, reference chains and overall evaluation results for E6, E7 and E7_2.
-
-Only partial code is provided. Full model training and inference code, model weights and core extraction implementations are not included. The scripts evaluate saved predictions; they do not generate predictions from images.
+- `Code/knowledge_graph/`: road knowledge graph triples.
+- `Code/evaluate.py` and `Code/metrics_core.py`: structure chain evaluation.
+- `Code/statistics.py` and `Code/config/`: statistical analysis.
+- `Code/results/`: saved predictions and evaluation results.
 
 ## Dataset
 
-The dataset is provided separately through Zenodo: [10.5281/zenodo.25236811](https://doi.org/10.5281/zenodo.25236811).
+Zenodo: [10.5281/zenodo.25236811](https://doi.org/10.5281/zenodo.25236811). The DOI has been reserved; the annotation release is pending publication.
 
-The released datasets and corresponding annotations are publicly available through Zenodo.
-
-The prepared data package contains:
-
-| Data | Scope and annotations |
-| --- | --- |
-| Detection | 790 images with Pascal VOC XML bounding-box annotations; 639 training, 72 validation and 79 test images. |
-| Structure training/validation | 506 training and 126 validation images with semantic masks and split lists. |
-| Independent evaluation | 110 images with semantic masks and researcher-confirmed A_current_GT structure-chain labels, grouped into 55 confirmed road-scene pairs. |
-
-Class mappings and split lists accompany the data. Semantic masks use indexed class labels; evaluation chains use seven road-component categories. The 506/126 release is a selected subset of historical training/validation data, not the complete training data used by every model. Training data and supervision differ between methods. Independent manually reviewed structure-chain labels are supplied for the evaluation set, not the training/validation images.
-
-Known limitations include pixel-identical detection images across training and validation (IDs 554 and 553), additional within-split duplicates, and within-split duplicates in the structure data. These splits are preserved rather than silently deduplicated. The researchers confirmed evaluation-scene independence and the 55 scene pairs. Consult the published Zenodo record for final file contents and reuse terms.
+The release contains reference structure chains for 110 evaluation images, class mappings, evaluation image IDs, and 55 road-scene pairs. Original images, semantic masks, and training and validation datasets are not included.
 
 ## Usage
 
-Requires Python 3.10 and NumPy. From the repository root:
+Install the dependencies from the repository root:
 
 ```bash
 python -m pip install -r requirements.txt
 ```
 
-After the Zenodo dataset is published, download and extract its evaluation labels and scene-pair table into the following local layout. These data files are not included in this GitHub repository:
-
-```text
-<repository root>/
-  Code/
-  Dataset/
-    Evaluation110/
-      structure_chains/
-        <image_id>.json
-      scene_pairs.csv
-```
-
-Keep all 110 JSON labels and their original filenames. Then run:
+After publication, download `annotations.zip` from Zenodo and extract its contents into `Dataset/Evaluation110/` relative to the repository root. The directory should contain `structure_chains/` and `scene_pairs.csv`. Keep the original filenames.
 
 ```bash
 python Code/evaluate.py --output outputs/evaluation
 python Code/statistics.py --profile E7_2 --output outputs/statistics
 ```
 
-Output directories must not already exist. Evaluation defaults to `Code/results/E7_2_per_sample.csv`; use `--predictions Code/results/E6_per_sample.csv` or `--predictions Code/results/E7_per_sample.csv` for other results. Statistical profiles are `E6`, `E7` and `E7_2`. Evaluation and statistical recomputation require the downloaded labels; image files are not needed for these commands. Follow the reuse terms accompanying the final dataset release.
+Use new output directories for each run. Statistical profiles `E6`, `E7`, and `E7_2` are supported.
+
+## Scope
+
+The scripts verify saved predictions and do not generate predictions from images. Full model training and inference implementations and model weights are not included. These materials support evaluation-level verification, not full model reproduction.
