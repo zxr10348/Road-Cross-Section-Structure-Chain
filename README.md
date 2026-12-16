@@ -15,7 +15,7 @@ Only partial code is provided. Full model training and inference code, model wei
 
 The dataset is provided separately through Zenodo: [10.5281/zenodo.25236811](https://doi.org/10.5281/zenodo.25236811).
 
-**Status: the DOI has been reserved; the dataset is still being uploaded and has not been formally published. The link may not resolve until publication.**
+The released datasets and corresponding annotations are publicly available through Zenodo.
 
 The prepared data package contains:
 
